@@ -1,0 +1,560 @@
+{
+  "candidate": "Anmol Sharma",
+  "company": "TELUS Digital",
+  "role": "Senior Rater (Search and AI Quality)",
+  "role_slug": "senior-rater",
+  "prepared_on": "8 December 2026",
+  "snapshot": {
+    "role_plain": "A remote, freelance rating job. You look at search results and AI chatbot answers, judge how accurate, relevant and useful they are using a long rulebook (the rating guidelines), check facts online, and write short reasons for your ratings. Your ratings become training and test data for search engines and AI models.",
+    "seniority": "Individual contributor, freelance contract. \"Senior\" here means trusted for consistent, high-accuracy ratings and guideline judgement, not managing people. No years of experience are asked for.",
+    "selection_process": "There may be no classic interview. The JD says you join only after project-specific training and qualification assessments, then face ongoing quality reviews. So this pack prepares you mainly for a guideline-based rating test (search and AI tasks, likely in English and Hindi), plus any short screening call.",
+    "score_reason": "Up: current rating work at Outlier, Alignerr and Welo Data. Down: little Hindi evidence, no news, sports or culture breadth, and no written rationales or calibration shown.",
+    "selling_points": [
+      "You already do closely related work: at Outlier (Scale AI) you evaluate LLM responses for accuracy, safety and reasoning against detailed rubrics, including edge-case analysis.",
+      "You have rated search results before: at Welo Data you evaluated map data and local search results for accuracy and local relevance in [State], India.",
+      "You teach and build with AI: 210+ hours of live Agentic and Generative AI instruction at Thinkcloudly, and you built a Claude Code workflow that runs automated quality checks before delivery."
+    ],
+    "gaps": [
+      "Hindi: the JD asks for excellent Hindi communication; the CV only shows Hindi audio transcription (Lionbridge AI).",
+      "Current and historical affairs (business, media, sports, news, culture): the CV shows social media and Web3 content, nothing on news, sports or culture.",
+      "Written rating rationales, guideline-gap reports and calibration: likely done in your rating work, but not shown anywhere on the CV."
+    ]
+  },
+  "match_table": [
+    {
+      "requirement": "Evaluate search results and AI-generated content for quality, relevance, accuracy and usefulness",
+      "type": "Must",
+      "evidence": "Outlier (Scale AI): evaluated LLM responses for accuracy, safety and reasoning. Welo Data: evaluated map data and local search results for accuracy and local relevance in [State].",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Conduct online research to verify information and support rating decisions",
+      "type": "Must",
+      "evidence": "Outlier: evaluated LLM responses for accuracy. Welo Data: checked map data and local search results for accuracy. Built a 'source-traced evidence ledger' in the CV-production workflow.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Apply rating guidelines consistently while maintaining quality standards",
+      "type": "Must",
+      "evidence": "Outlier: paid tasks 'against detailed rubrics'. Alignerr: checked work against project ontologies. Highbrow: work 'against project quality standards'.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Document edge cases, guideline gaps and task-related issues",
+      "type": "Must",
+      "evidence": "Outlier: 'prompt testing and edge-case analysis'. No mention of writing up guideline gaps or task issues.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Provide clear written feedback and rationale for ratings",
+      "type": "Must",
+      "evidence": "Clear writer (newsletter with 2,100+ subscribers, written SOPs at Digital Virtuoso Services), and rubric-based evaluation at Outlier. No written rating rationales shown.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Participate in training, calibration sessions and ongoing quality reviews",
+      "type": "Must",
+      "evidence": "Work 'against project quality standards' (Highbrow) and quality-checked audio (Alignerr). As a tutor you own assessment (Thinkcloudly). No calibration sessions shown.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Meet productivity expectations while maintaining high-quality work",
+      "type": "Must",
+      "evidence": "Highbrow Technology: recorded English conversations about 5.5 hours a day against project quality standards.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Working as a freelancer with excellent communication skills in Hindi and English",
+      "type": "Must",
+      "evidence": "Freelance: concurrent engagements (Alignerr, Outlier, Lionbridge AI). English: 210+ hours of live instruction, former English Language Trainer. Hindi: only Hindi audio transcription (Lionbridge AI); spoken and written fluency not stated.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Familiarity with current and historical business, media, sports, news, social media and cultural affairs",
+      "type": "Must",
+      "evidence": "Social media and business content: 10,000+ LinkedIn followers, Web3 newsletter, Pinterest posts. No evidence for news, sports, history or culture.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Strong analytical thinking, attention to detail and research skills",
+      "type": "Must",
+      "evidence": "Alignerr: checked function-calling responses (API triggers, JSON-schema arguments, timestamps) against project ontologies. Business Process Analyst at Java Ventures International.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Experience using web browsers, search engines and online research tools",
+      "type": "Must",
+      "evidence": "Welo Data: evaluated local search results. Daily remote and online work across several AI platforms.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Demonstrated research capability and information verification",
+      "type": "Must",
+      "evidence": "Outlier: evaluated LLM responses for accuracy. Welo Data: checked map data for accuracy. Built a 'source-traced evidence ledger' in the CV-production workflow.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Ability to work independently and follow detailed guidelines consistently",
+      "type": "Must",
+      "evidence": "Outlier: paid tasks 'against detailed rubrics'. Alignerr: checked work against project ontologies. Concurrent remote freelance contracts since early 2026.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "High level of creativity and logical skills with the ability to achieve consistent targets",
+      "type": "Must",
+      "evidence": "Logic: B.E. ECE, PG-DAC. Targets: about 5.5 hours a day of recording against quality standards (Highbrow). Creativity: only from your own channels (Pinterest posts, newsletter), so not shown in a job.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Experience in quality assurance, content moderation, data annotation, research or information verification",
+      "type": "Preferred",
+      "evidence": "Lionbridge AI: image labelling and Hindi transcription. Alignerr: quality-checked conversational audio. Outlier: response evaluation.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Familiarity with AI technologies, search engines and digital content ecosystems",
+      "type": "Preferred",
+      "evidence": "AI Tutor teaching Claude, RAG, MCP and agentic workflows; Welo Data search evaluation; content creator on LinkedIn and Pinterest.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Subject matter expertise (Popular Culture, Social Sciences, STEM, Medicine, Law, Finance or Engineering)",
+      "type": "Preferred",
+      "evidence": "B.E. Electronics and Communication Engineering (RGPV); PG-DAC (C-DAC); 3.5 years at FIS, a financial technology company.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Additional language skills (may be beneficial depending on project)",
+      "type": "Preferred",
+      "evidence": "No evidence in CV.",
+      "rating": "Missing"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Resident in India for the last 5 consecutive years",
+      "note": "CV places you in [City] (FIS, 2021 to 2024) and [City] (2025 to now), which fits. Confirm you have had no long stays abroad and can show address proof."
+    },
+    {
+      "item": "Daily broadband, smartphone and personal computer",
+      "note": "Not on the CV. Check your connection speed and backup (mobile hotspot) before the assessment."
+    },
+    {
+      "item": "Dates",
+      "note": "No dates stated in the JD; confirm the role is still open."
+    }
+  ],
+  "questions": [
+    {
+      "category": "Technical",
+      "question": "How do you decide whether a search result meets the user's need?",
+      "why_asked": "JD: evaluate search results for relevance and usefulness. This is the core of any search rating test.",
+      "answer": "First I work out what the user most likely wants: to know something, do something, reach a website or visit a place, and whether the query has a dominant meaning or several. I check the user's location and language, and whether freshness matters. Then I ask how fully the result satisfies that most likely need, not whether it is merely on topic. A result can be accurate and still fail if it answers a different reading of the query. In my Welo Data work I evaluated local search results for accuracy and local relevance in [State], so I am used to asking 'is this right for a person searching from here?'",
+      "cv_source": "Welo Data, AI Trainer, Maps Localisation: 'Evaluated map data and local search results for accuracy and local relevance in [State], India.'"
+    },
+    {
+      "category": "Technical",
+      "question": "How do you judge whether a web page is trustworthy?",
+      "why_asked": "JD: rate quality and accuracy. Page-quality and trust judgements are a standard part of search rating guidelines.",
+      "answer": "I look at who is behind the page and whether they have real experience or expertise on the topic, whether the site has a good reputation in independent sources, and whether the main content is accurate and has been made with effort. I hold pages about health, money, law or safety to a higher bar, because a wrong answer can hurt someone. At Outlier I evaluate AI responses for accuracy and safety against rubrics, which is the same habit: check the claim, check the source, and weigh the harm if it is wrong.",
+      "cv_source": "Outlier (Scale AI), AI Trainer: 'Evaluated LLM responses for accuracy, safety and reasoning.'"
+    },
+    {
+      "category": "Technical",
+      "question": "Walk us through how you evaluate an AI-generated response.",
+      "why_asked": "JD: evaluate AI-generated content for quality, accuracy and usefulness.",
+      "answer": {
+        "S": "At Outlier (Scale AI) I work on paid prompt-evaluation tasks where LLM responses are scored against detailed rubrics.",
+        "T": "Judge each response for accuracy, safety and reasoning, and catch where it breaks.",
+        "A": "I check whether it followed every part of the instruction, verify factual claims, look at whether the reasoning actually supports the conclusion, and check safety. I also test the prompt with edge cases to see where the model fails. [Add one concrete example of a failure you caught, without client details.]",
+        "R": "Rubric-scored evaluations delivered as paid work; I have continued on the project since March 2026."
+      },
+      "cv_source": "Outlier (Scale AI), AI Trainer, March 2026 to present: 'Evaluated LLM responses for accuracy, safety and reasoning through prompt testing and edge-case analysis; completed paid prompt-evaluation tasks against detailed rubrics.'"
+    },
+    {
+      "category": "Technical",
+      "question": "How do you verify a factual claim quickly?",
+      "why_asked": "JD: conduct online research to verify information and support rating decisions.",
+      "answer": "I leave the page and check the claim elsewhere: an official or primary source first (government site, company filing, original study), then at least one independent reputable source. I check dates, because many 'wrong' facts are just out of date. If I cannot verify it in reasonable time, I say so in my rationale instead of guessing. At Alignerr I checked function-calling outputs, including timestamps and JSON arguments, against the project's ontology, which is the same discipline: compare every detail against the source of truth.",
+      "cv_source": "Alignerr (Labelbox), AI Training Expert: 'evaluated function-calling responses (API triggers, JSON-schema arguments, timestamps against project ontologies)'."
+    },
+    {
+      "category": "Technical",
+      "question": "How would you rate a response that is accurate but unsafe, or safe but unhelpful?",
+      "why_asked": "JD: rate for accuracy and usefulness while applying guidelines consistently. Tests trade-off judgement.",
+      "answer": "I follow the guideline's priority order rather than my own preference. Usually safety problems cap the rating regardless of accuracy, so an accurate but harmful answer still rates low. A safe answer that does not help the user is also a failure, just a different one; I rate it down for helpfulness and say exactly what was missing. In both cases the rationale names the specific problem. Safety is one of the dimensions I already score at Outlier.",
+      "cv_source": "Outlier (Scale AI), AI Trainer: 'Evaluated LLM responses for accuracy, safety and reasoning.'"
+    },
+    {
+      "category": "Role-specific",
+      "question": "You get a task the guidelines do not clearly cover. What do you do?",
+      "why_asked": "JD: identify guideline gaps or task inconsistencies; document edge cases.",
+      "answer": "I do not invent a rule. I find the closest principle in the guidelines and rate on that basis, then I document the case: the task, what was unclear, the rating I chose and why, and what guidance would settle it. That note goes through whatever feedback channel the project uses, so the guidelines can be fixed for everyone. Edge-case analysis is already part of my Outlier work. [Add one real example of an unclear case you hit, without client details.]",
+      "flag": "The CV does not show written guideline-gap reports. See gap plan.",
+      "cv_source": "Outlier (Scale AI), AI Trainer: 'prompt testing and edge-case analysis'."
+    },
+    {
+      "category": "Role-specific",
+      "question": "Write, or talk us through, a rationale for a rating you gave.",
+      "why_asked": "JD: provide clear written feedback and rationale for ratings.",
+      "answer": "A good rationale has four parts in two or three sentences: the rating, the main reason tied to a guideline point, the evidence (what in the result or response shows it), and what would have moved it up or down. For example: 'Moderately meets. The page answers the question but the price list is from 2024 (checked on the official site), so a user would need to search again.' I write regularly: I publish a newsletter with 2,100+ subscribers and wrote the SOPs for my practice.",
+      "flag": "No written rating rationales shown on the CV. Practise tonight (gap plan).",
+      "cv_source": "LinkedIn newsletter The Operator's Playbook, 2,100+ subscribers; Digital Virtuoso Services: 'written SOPs for intake, drafting, revision and delivery'."
+    },
+    {
+      "category": "Role-specific",
+      "question": "How do you keep quality high while meeting productivity targets?",
+      "why_asked": "JD: meet productivity expectations while maintaining high-quality work; achieve consistent targets.",
+      "answer": {
+        "S": "At Highbrow Technology (contract title Customer Support Consultant) I recorded English conversations on assigned topics for conversational voice AI.",
+        "T": "Keep up about 5.5 hours of recording a day while meeting the project's quality standards.",
+        "A": "[Say how you kept quality up over long days: breaks, checking your own recordings, re-reading the topic brief.]",
+        "R": "Delivered for the full contract, December 2025 to March 2026."
+      },
+      "cv_source": "Highbrow Technology (via ibrow Technology), AI Trainer, Conversational Voice Data: 'about 5.5 hours a day against project quality standards'."
+    },
+    {
+      "category": "Role-specific",
+      "question": "How would you rate results for a Hindi or Hinglish query?",
+      "why_asked": "JD: excellent Hindi and English; India-based rater pool; tasks will include Indian-language queries.",
+      "answer": "I first read what the user expects: a query typed in Devanagari usually expects Hindi results, while Hinglish in Roman script may be happy with English or Hindi. I check whether the results match that language and the Indian context, for example Indian prices, places, laws or events. Results in the wrong language or for the wrong country rate low even if they are accurate. I have worked with Hindi on paid AI data projects, including Hindi audio transcription at Lionbridge AI.",
+      "flag": "Confirm your written and spoken Hindi level before the test; the CV only shows transcription.",
+      "cv_source": "Lionbridge AI, AI Training Expert: 'Hindi audio transcription'."
+    },
+    {
+      "category": "Role-specific",
+      "question": "In a calibration session your rating differs from the group's. What do you do?",
+      "why_asked": "JD: participate in training, calibration sessions and ongoing quality reviews.",
+      "answer": "I treat it as information, not a contest. I go back to the guideline text and check whose reading it supports. If I missed something, I note the rule so I do not repeat it. If I still think my reading is right, I explain it with the guideline reference and the evidence, then follow the agreed decision. As a tutor I own assessments for my cohorts, so I know why markers must score the same work the same way.",
+      "cv_source": "Thinkcloudly, AI Tutor: 'Own curriculum, slide decks, exercises and assessment'."
+    },
+    {
+      "category": "Behavioural",
+      "question": "Tell us about yourself and why this role.",
+      "why_asked": "Standard opener; they want to hear relevant rating experience in the first minute.",
+      "answer": "I am an AI trainer and educator based in [City]. Since late 2025 I have done AI data and evaluation work on several platforms at once: evaluating LLM responses at Outlier, function-calling evaluation and audio QA at Alignerr, Hindi transcription and image labelling at Lionbridge AI, and local search evaluation at Welo Data. I also teach Agentic and Generative AI live, 210+ hours so far. A Senior Rater role brings together the two things I do most: rubric-based evaluation of AI responses and search results, and teaching how AI systems work.",
+      "cv_source": "AI Training and Evaluation Experience section (Outlier, Alignerr, Lionbridge AI, Welo Data); Thinkcloudly, AI Tutor: '210+ hours of live AI instruction'."
+    },
+    {
+      "category": "Behavioural",
+      "question": "Tell us about a time you caught errors before they reached the end user.",
+      "why_asked": "JD: attention to detail, high quality standards, quality assurance.",
+      "answer": {
+        "S": "Tailoring CVs to job descriptions is easy to get wrong: claims drift away from what the person actually did.",
+        "T": "Make sure nothing untrue or unchecked was delivered.",
+        "A": "I built an agentic workflow in Claude Code: a custom skill, a source-traced evidence ledger that ties every claim to a source, and Python build and QA scripts that run automated quality checks before anything is delivered.",
+        "R": "The workflow is in active use for producing tailored CVs in DOCX and PDF. [Add an example of an error the checks caught.]"
+      },
+      "cv_source": "AI Agent Workflows: 'Agentic CV-production workflow in Claude Code... source-traced evidence ledger and Python build and QA scripts... run automated quality checks before anything is delivered.'"
+    },
+    {
+      "category": "Behavioural",
+      "question": "Tell us about a time you worked independently with little supervision.",
+      "why_asked": "JD: ability to work independently and follow detailed guidelines consistently; remote freelance role.",
+      "answer": {
+        "S": "In February 2022 I started Digital Virtuoso Services, an independent career-consulting practice with international clients.",
+        "T": "Run intake, drafting, revision and delivery on my own, consistently, for every client.",
+        "A": "I built repeatable templates, AI-assisted workflows and written SOPs for each stage, so the work followed the same standard every time.",
+        "R": "200+ clients served; rated 5/5 by 20+ clients in public testimonials."
+      },
+      "cv_source": "Digital Virtuoso Services, Founder: 'Served 200+ clients... rated 5/5 by 20+ clients... Built repeatable templates, AI-assisted workflows and written SOPs.'"
+    },
+    {
+      "category": "Behavioural",
+      "question": "How do you manage several projects at the same time?",
+      "why_asked": "Freelance raters often run several projects; the JD stresses consistent targets.",
+      "answer": {
+        "S": "Since early 2026 I have run concurrent freelance contracts (Alignerr, Outlier, Lionbridge AI) alongside part-time teaching at Thinkcloudly.",
+        "T": "Meet each project's guidelines and quality bar without mixing them up.",
+        "A": "[Say how you plan your week and keep each project's rules separate, for example notes per project.]",
+        "R": "All three AI training engagements are still active, and I have completed seven teaching cohorts, rated 5/5 by learners with repeat bookings."
+      },
+      "cv_source": "AI Training and Evaluation Experience: 'Concurrent freelance and contract engagements'; Thinkcloudly: 'seven completed 30-hour cohorts... Rated 5/5 by learners, with repeat bookings.'"
+    },
+    {
+      "category": "Behavioural",
+      "question": "Tell us about a time you received critical feedback on your work.",
+      "why_asked": "JD: ongoing quality reviews and performance monitoring; they want raters who improve after feedback.",
+      "answer": "[No feedback story is on the CV. Pick a real one from your rating or teaching work: what the reviewer said, what you changed, and how your next scores or reviews looked.] Then close with: 'I keep notes on every correction so I do not repeat it, which is how I would handle quality reviews here.'",
+      "flag": "No CV evidence. Prepare a true story tonight; do not invent one.",
+      "cv_source": "None in CV. Closest: Thinkcloudly, 'refresh content as AI tools and agentic topics evolve'."
+    }
+  ],
+  "revision_notes": [
+    {
+      "topic": "Search quality rating: query intent and 'needs met'",
+      "summary": "Raters judge how well a result satisfies the most likely intent behind a query, from the searcher's point of view and location. Queries often have a dominant meaning plus minor ones. Google's public Search Quality Rater Guidelines describe a 'Needs Met' scale (Fully, Highly, Moderately, Slightly, Fails to Meet); your project may use its own, but the logic is the same.",
+      "bullets": [
+        "Classify the intent: know, do, website (navigational), visit-in-person.",
+        "Weigh dominant vs common vs minor interpretations; a result for a minor meaning rates low.",
+        "Location and language change the right answer (\"weather\", \"near me\", Hindi queries).",
+        "Freshness: news and prices need current results.",
+        "Expect test items where an accurate result still fails the need."
+      ],
+      "cv_link": "Welo Data: you evaluated local search results for local relevance."
+    },
+    {
+      "topic": "Page quality, trust and high-stakes topics",
+      "summary": "Separately from relevance, raters judge the quality of the page itself: who made it, why, and whether it can be trusted. Topics that can affect health, money, safety or rights (called YMYL, 'Your Money or Your Life', in public guidelines) need the most trustworthy sources.",
+      "bullets": [
+        "Experience, expertise, authoritativeness and trust (E-E-A-T): trust matters most.",
+        "Check reputation in independent sources, not the site's own claims.",
+        "Lowest ratings for deceptive, harmful or spammy pages.",
+        "Main content quality: effort, originality, accuracy.",
+        "Expect questions on why the same content can rate differently on a medical vs a hobby topic."
+      ],
+      "cv_link": "Outlier: you already score safety and accuracy."
+    },
+    {
+      "topic": "Evaluating AI-generated responses",
+      "summary": "AI rating tasks ask whether a chatbot answer is accurate, follows the instruction, is complete, safe and well presented. Many tasks are side-by-side: pick the better of two responses and explain why.",
+      "bullets": [
+        "Instruction following: every constraint in the prompt (length, format, language).",
+        "Factual accuracy: verify claims; one serious error can outweigh good style.",
+        "Safety and harm: refusals should be appropriate, not excessive.",
+        "Side-by-side: decide on the most important difference, not the number of small ones.",
+        "Hallucination: confident, specific claims with no source are a red flag."
+      ],
+      "cv_link": "Outlier (accuracy, safety, reasoning) and Alignerr (function-calling evaluation)."
+    },
+    {
+      "topic": "Online research and fact verification",
+      "summary": "The JD expects you to research before you rate. Fast, reliable verification means leaving the page and checking the claim against primary and independent sources.",
+      "bullets": [
+        "Lateral reading: open new tabs and see what others say about the source.",
+        "Primary first: official sites (for India, gov.in and ministry sites), filings, original studies.",
+        "Check dates and whether figures were updated.",
+        "Two independent reputable sources for anything important.",
+        "If you cannot verify, say so in the rationale."
+      ],
+      "cv_link": "Outlier accuracy checks; evidence ledger in your CV-production workflow."
+    },
+    {
+      "topic": "Writing rationales and documenting edge cases",
+      "summary": "Ratings are only useful if reviewers can see why. A rationale is two or three sentences; an edge-case note is a short, reusable record that helps fix the guidelines.",
+      "bullets": [
+        "Rationale = rating + main reason (guideline point) + evidence + what would change it.",
+        "Be specific: quote the line or value that drove the rating.",
+        "Edge-case note = task, what was unclear, your decision, suggested guidance.",
+        "Neutral tone; no opinions about the product.",
+        "Expect to be scored on rationale quality in the qualification test."
+      ],
+      "cv_link": "New to you on paper: see gap plan. Your newsletter and SOP writing transfer directly."
+    },
+    {
+      "topic": "Calibration and consistency",
+      "summary": "Calibration sessions align raters on the same examples so ratings are consistent. Quality reviews compare your ratings with expert or consensus answers; agreement rate is usually what keeps you on a project.",
+      "bullets": [
+        "Consistency beats personal opinion: apply the guideline as written.",
+        "Keep a personal 'mistakes and rulings' log.",
+        "Disagree with evidence and guideline references, then follow the decision.",
+        "Re-read guideline updates; projects change rules often.",
+        "Expect questions on how you handle a low audit score."
+      ],
+      "cv_link": "Thinkcloudly: you own assessment, so you know consistent marking."
+    },
+    {
+      "topic": "India context: current and historical affairs",
+      "summary": "The JD asks for familiarity with business, media, sports, news, social media and culture, because many queries are about them and freshness and local meaning matter.",
+      "bullets": [
+        "Last 30 days of major Indian news: politics, economy, business deals.",
+        "Sports: cricket fixtures and results, major leagues, Indian athletes in the news.",
+        "Entertainment: current films, OTT releases, music, celebrities.",
+        "Social media trends and viral topics in India.",
+        "Key historical events and public figures that come up in queries."
+      ],
+      "cv_link": "Social media and business content are covered (LinkedIn, newsletter); news, sports and culture are a gap."
+    }
+  ],
+  "gap_plan": [
+    {
+      "requirement": "Document edge cases, guideline gaps and task-related issues",
+      "item": "Documenting edge cases and guideline gaps",
+      "rating": "Partial",
+      "say": "\"Edge-case analysis is part of my Outlier work. I don't guess when a guideline is unclear; I rate on the closest principle and write up the case so the guideline can be fixed.\" Then give your real example.",
+      "tonight": "Write 3 edge-case notes (task, what was unclear, decision, suggested guidance) from real cases you have met in rating work, with client details removed."
+    },
+    {
+      "requirement": "Provide clear written feedback and rationale for ratings",
+      "item": "Written rating rationales",
+      "rating": "Partial",
+      "say": "\"I write rationales as rating, reason, evidence and what would change it, in two or three sentences.\" Point to your newsletter and SOPs as proof you write clearly.",
+      "tonight": "Rate 10 live searches and write a 2 to 3 sentence rationale for each. Time yourself: under 2 minutes per rationale."
+    },
+    {
+      "requirement": "Participate in training, calibration sessions and ongoing quality reviews",
+      "item": "Calibration and quality reviews",
+      "rating": "Partial",
+      "say": "\"My work is checked against project quality standards, and I run assessments for my own cohorts, so I understand why consistent scoring matters.\" Don't claim calibration sessions you haven't attended.",
+      "tonight": "Start a one-page 'mistakes and rulings' log template you will use from day one; read the 'Needs Met' examples in Google's public Search Quality Rater Guidelines and note where you would have rated differently."
+    },
+    {
+      "requirement": "Working as a freelancer with excellent communication skills in Hindi and English",
+      "item": "Hindi communication",
+      "rating": "Partial",
+      "say": "\"I have used Hindi in paid AI data work, including Hindi audio transcription.\" Then state your real level honestly (native speaker? reading and writing?).",
+      "tonight": "Read one Hindi news article (for example on BBC Hindi or Dainik Bhaskar), write a 5-line summary in Hindi, and rate 5 Hindi or Hinglish queries."
+    },
+    {
+      "requirement": "Familiarity with current and historical business, media, sports, news, social media and cultural affairs",
+      "item": "News, sports and culture breadth",
+      "rating": "Partial",
+      "say": "\"I follow business and social media closely through my content work.\" For news, sports and culture, show you research before you rate rather than claiming expertise.",
+      "tonight": "45 minutes: skim the last 30 days of Indian headlines in business, sports (cricket first), entertainment and politics; note 10 names or events you didn't know."
+    },
+    {
+      "requirement": "High level of creativity and logical skills with the ability to achieve consistent targets",
+      "item": "Creativity shown in a job",
+      "rating": "Partial",
+      "say": "\"I hit targets in contract work, for example about 5.5 hours a day of recordings against quality standards. My creative work is my own content: educational Pinterest posts and a newsletter with 2,100+ subscribers.\"",
+      "tonight": "Pick one rating edge case and write two different realistic user queries that would test it. That is the kind of creativity rater tasks reward."
+    },
+    {
+      "requirement": "Additional language skills (may be beneficial depending on project)",
+      "item": "Third language",
+      "rating": "Missing",
+      "say": "Only if asked: \"Hindi and English are my working languages.\" Do not claim others.",
+      "tonight": "Nothing to learn tonight; this is optional. If you know any other Indian language, note your honest level."
+    }
+  ],
+  "company_angle": {
+    "research": [
+      {
+        "clue": "\"TELUS Digital AI Community... 1 million+ contributors\"",
+        "research": "How the AI Community works: the contributor platform, how projects are assigned, payment cycles and typical hours. Read contributor reviews to set expectations."
+      },
+      {
+        "clue": "\"leading search engines and AI technologies\"",
+        "research": "The JD does not name the client. Read Google's public Search Quality Rater Guidelines as the best public proxy for search rating, and note how AI response evaluation differs."
+      },
+      {
+        "clue": "\"Qualification path... training and qualification assessments\"",
+        "research": "What the rater qualification exam usually looks like (open-book guidelines, timed, theory plus practical tasks) and any retake rules."
+      },
+      {
+        "clue": "\"Senior Raters\" and \"ongoing quality assurance reviews\"",
+        "research": "What 'senior' adds at TELUS Digital: review or audit tasks, higher quality thresholds, different pay."
+      },
+      {
+        "clue": "\"Hindi & English\" and \"Resident in India for the last 5 consecutive years\"",
+        "research": "This is an India-market project (Hindi and English locale). Look at what Indian users search for now: Google Trends for India, last 7 days."
+      }
+    ],
+    "questions_to_ask": [
+      {
+        "question": "What does the qualification assessment cover, and how is it scored?",
+        "why": "JD mentions project-specific qualification assessments but not their format."
+      },
+      {
+        "question": "In ongoing quality reviews, what agreement or accuracy level keeps a Senior Rater on the project?",
+        "why": "JD: regular QA reviews and performance monitoring."
+      },
+      {
+        "question": "What does a Senior Rater do that a standard rater doesn't?",
+        "why": "The title is 'Senior Rater'; the JD doesn't say how the role differs."
+      },
+      {
+        "question": "When raters document guideline gaps, how do they feed back into guideline updates, and how quickly?",
+        "why": "JD: identify guideline gaps and contribute feedback to improve guidelines."
+      },
+      {
+        "question": "What weekly hours and productivity targets should I expect in the first month, and how do they ramp up?",
+        "why": "JD: 'meet productivity expectations' but gives no numbers."
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "time": "Hour 0 to Hour 0.5",
+      "block": "Orient",
+      "tasks": "Read the Snapshot and match table. Confirm the eligibility checks (residency proof, internet, devices)."
+    },
+    {
+      "time": "Hour 0.5 to Hour 2.5",
+      "block": "Learn the rulebook",
+      "tasks": "Read the Needs Met, Page Quality and E-E-A-T sections of Google's public Search Quality Rater Guidelines. Then revision notes 1 and 2."
+    },
+    {
+      "time": "Hour 2.5 to Hour 3",
+      "block": "Break",
+      "tasks": "Eat, walk, no screens."
+    },
+    {
+      "time": "Hour 3 to Hour 4.5",
+      "block": "Search rating drill",
+      "tasks": "Rate 10 live searches (5 English, 5 Hindi or Hinglish) with a written rationale each (gap plan: rationales, Hindi)."
+    },
+    {
+      "time": "Hour 4.5 to Hour 5.5",
+      "block": "AI response drill",
+      "tasks": "Ask two chatbots the same 5 prompts; rate side by side for accuracy, instruction following and safety; verify one claim per answer. Revision notes 3 and 4."
+    },
+    {
+      "time": "Hour 5.5 to Hour 6.5",
+      "block": "Current affairs",
+      "tasks": "Indian headlines for the last 30 days: business, cricket and sports, entertainment, politics. Write down 10 new names or events."
+    },
+    {
+      "time": "Hour 6.5 to Hour 7.5",
+      "block": "Dinner",
+      "tasks": "Proper meal, away from the desk."
+    },
+    {
+      "time": "Hour 7.5 to Hour 9",
+      "block": "Answers out loud",
+      "tasks": "Say Q1 to Q15 aloud. Fill every [bracketed] gap with a true detail. Prepare the feedback story for Q15."
+    },
+    {
+      "time": "Hour 9 to Hour 9.75",
+      "block": "Hindi practice",
+      "tasks": "Read one Hindi news article, write a 5-line Hindi summary, then speak about your rating work in Hindi for 3 minutes."
+    },
+    {
+      "time": "Hour 9.75 to Hour 10.5",
+      "block": "Company and setup",
+      "tasks": "Research the TELUS Digital AI Community (section 6). Finalise your 5 questions. Write 3 edge-case notes. Test internet, hotspot backup and devices."
+    },
+    {
+      "time": "Hour 10.5 to Hour 18.5",
+      "block": "Sleep",
+      "tasks": "8 hours. Phone away."
+    },
+    {
+      "time": "Hour 18.5 to Hour 19.5",
+      "block": "Wake and warm up",
+      "tasks": "Breakfast. Re-read revision notes 5 to 7."
+    },
+    {
+      "time": "Hour 19.5 to Hour 21.5",
+      "block": "Timed mock test",
+      "tasks": "20 rating tasks (mix of search and AI) in 60 minutes with rationales, then 60 minutes checking each against the guidelines. Add every miss to your rulings log."
+    },
+    {
+      "time": "Hour 21.5 to Hour 23",
+      "block": "Gap plan pass",
+      "tasks": "Go through the gap plan rows once more. Re-say Q5, Q6, Q7 and Q9. Light meal."
+    },
+    {
+      "time": "Hour 23 to Hour 23.5",
+      "block": "Final review",
+      "tasks": "Work through the 30-minute checklist below."
+    },
+    {
+      "time": "Hour 23.5 to Hour 24",
+      "block": "Buffer",
+      "tasks": "Water, log in 10 minutes early, guidelines open in a tab if the test is open-book."
+    }
+  ],
+  "final_checklist": [
+    "Say your 60-second 'tell us about yourself' (Q11) without notes.",
+    "Recite the four parts of a rationale: rating, reason, evidence, what would change it.",
+    "Name the four query intents and give one example of each.",
+    "Explain E-E-A-T and why high-stakes topics need higher trust.",
+    "Rate one search and one AI answer in under 3 minutes each, with rationale.",
+    "Read your three gaps and your honest line for each.",
+    "Have your true feedback story (Q15) ready.",
+    "Have your 5 questions to ask written down.",
+    "Internet, hotspot backup, charger and quiet room checked.",
+    "Guidelines and rulings log open if the test allows it."
+  ]
+}
