@@ -14,7 +14,7 @@ The pack always has seven sections, in this order:
 
 It never invents experience. Where the CV says *what* you did but not *how*, the answer leaves a `[bracketed prompt]` for you to fill from memory, and weak spots are flagged instead of bluffed.
 
-> **Note:** the match score is a guide, not a verdict. It follows a fixed formula, but some Strong/Partial/Missing calls need judgement, so two runs on the same JD and CV can differ by about 5 points.
+> **Note:** the match score is a guide, not a verdict. It follows a fixed formula, but some Strong/Partial/Missing calls need judgement, so two runs on the same JD and CV can differ by about 5 to 7 points.
 
 ---
 
@@ -65,6 +65,8 @@ AI TRAINING AND EVALUATION EXPERIENCE
 The skill was given exactly these two files (the full JD text and the full CV PDF), with no other instructions.
 
 ## The output it produced (key excerpts)
+
+> The inputs above are short excerpts. The pack below was built from the full JD and the full 2-page CV, which is why it scores 78. Running the skill on these excerpts alone gives a lower score (about 45 to 50), because the excerpt CV holds less evidence.
 
 Full pack: **[examples/telus-digital-senior-rater-prep-pack.pdf](jd-interview-prep-pack/examples/telus-digital-senior-rater-prep-pack.pdf)** (12 pages; [DOCX version](jd-interview-prep-pack/examples/telus-digital-senior-rater-prep-pack.docx))
 

@@ -93,3 +93,16 @@ The final JD 2 run applied the restated-list rule correctly: 3 rows, 50/100, no 
 |---|---|
 | The final JD 2 pack said the candidate "compared tools across 210+ hours of live teaching"; the CV only says he *teaches* those tools. The reference example had similar upgrades ("understand how AI systems fail from the inside", "I write for a living", "you already do this job"). | New hard rule 2, **Restate, never upgrade**: selling points, match evidence and answers use the CV's own verbs and scope (teaching is not comparing, "contributed" is not "led", a list of tools is not a ranking). Each claim is checked against its CV line and cut back or marked as inference. New quality check: re-read every selling point and answer against its CV source. |
 | | The JD 2 test pack and the TELUS example were corrected and rebuilt (scores unchanged: 50 and 78). |
+
+## v1.9: portability test (published SKILL.md in fresh, no-history chats)
+
+The raw `SKILL.md` was fetched from this public repo and given to two fresh agents with no history (one standard model, one smaller model as a stand-in for a weaker tool), with the README's example JD and CV as input. Both followed the file without stalling, built the DOCX and PDF with all seven sections, invented no CV facts and leaked no contact details. Scores were 50 and 43 (the excerpt CV holds less evidence than the full CV behind the 78 example). Places where both runs had to guess:
+
+| Problem | Fix |
+|---|---|
+| Typo: "or or a listed line". | Fixed. |
+| "Working as a freelancer with excellent Hindi & English" mixes eligibility with a skill; no rule for it. | Mixed lines stay one scored row rated on the skill part; the eligibility part also goes in Eligibility checks. |
+| Section 2 said "every requirement appears", clashing with moving eligibility lines out of the table. | "except the eligibility items moved out in step 3.2". |
+| A mock was only defined for AI and video interviews; the TELUS JD has a qualification test. Unclear if an assessment-only stage counts as "no human". | Added a timed practice-task mock for qualification tests and rating assessments; an assessment with no interview counts as no human for the 5 questions. |
+| "Every part of the line" read two ways (quality / relevance / accuracy / usefulness), the main cause of the 7-point gap. | Every part means every action and object the line names, not every quality word in a list of criteria. |
+| The README example JD and CV contain "...", with no rule for truncated input. | Work only from the visible text and say so in the Snapshot. README now notes that its example inputs are excerpts and the 78 came from the full CV. |
