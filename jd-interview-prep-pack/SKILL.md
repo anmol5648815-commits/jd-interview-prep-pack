@@ -3,7 +3,7 @@ name: jd-interview-prep-pack
 description: Turns a job description and CV into a 24-hour interview prep pack (DOCX/PDF). Use for interview prep, "prepare me for this job", "I have an interview tomorrow", or when given a JD and CV.
 license: MIT
 metadata:
-  version: "1.9"
+  version: "1.9.1"
 ---
 
 # 24-Hour Interview Prep Pack
@@ -52,7 +52,7 @@ The candidate has one job description (JD), one CV and about 24 hours. Produce a
    - **Partial:** the same kind of activity in a different setting or at a smaller scale, or the skill is listed with no example.
    - **Missing:** nothing in the CV, or only a loosely related activity (a different kind of work that merely shares a word or a skill area).
    - Evidence only from the candidate's own channels, own business or personal projects is rated **Partial**, however large the numbers. Work delivered to paying clients through the candidate's own business is client engagement (it can be Strong); the business's own social channels are own channels (Partial). The exception is when the JD line itself accepts personal or self-directed work ("self-directed", "your own work", "personal projects"); then it can be Strong.
-   - A line joining several things with "and" ("create and evaluate X") needs evidence for every part to be Strong; if only some parts are evidenced, it is Partial.
+   - A line joining several things with "and" ("create and evaluate X") needs evidence for every part to be Strong; if only some parts are evidenced, it is Partial. "Every part" means every action and every object the line names (evaluate *search results* and *AI content*), not every quality word in a list of criteria ("quality, relevance, accuracy and usefulness"): if each action and object is directly evidenced, the row can be Strong even when the CV names only some of those criteria.
 4. **Match score (out of 100):** Strong = 1, Partial = 0.5, Missing = 0.
    `score = 70 × (Must points ÷ Must count) + 30 × (Preferred points ÷ Preferred count)`, rounded to the nearest whole number (.5 rounds up). If there are fewer than 2 Preferred items, score every row as Must, `score = 100 × (points ÷ rows)`, so one row never carries 30% of the score. Never split or merge rows to change which formula applies. Give a reason of at most 30 words naming the biggest driver up and down.
    Worked example: 8 Must rows (5 Strong, 2 Partial, 1 Missing = 6 points) and 4 Preferred rows (1 Strong, 2 Partial, 1 Missing = 2 points): `70 × 6/8 + 30 × 2/4 = 52.5 + 15 = 67.5`, rounded to 68. With 9 rows and only 1 Preferred: all 9 rows score equally, `100 × points ÷ 9`.
