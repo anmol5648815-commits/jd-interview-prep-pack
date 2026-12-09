@@ -1,6 +1,9 @@
 ---
 name: jd-interview-prep-pack
-description: Turns a job description and the candidate's CV/resume into a print-ready 24-Hour Interview Prep Pack (DOCX and PDF) with a match score, JD-to-CV match table, likely interview questions with STAR answer drafts built only from real CV facts, revision notes, a gap plan, questions to ask the interviewer and an hour-by-hour schedule. Use when someone says "prepare me for this job", "interview prep from this JD", "I have an interview tomorrow", "help me get ready for this role", "what will they ask me", or shares a job posting together with their CV and wants to prepare.
+description: Turns a job description and CV into a 24-hour interview prep pack (DOCX/PDF). Use for interview prep, "prepare me for this job", "I have an interview tomorrow", or when given a JD and CV.
+license: MIT
+metadata:
+  version: "1.9"
 ---
 
 # 24-Hour Interview Prep Pack
@@ -11,8 +14,17 @@ The candidate has one job description (JD), one CV and about 24 hours. Produce a
 
 - **No CV?** Ask for it (PDF, DOCX, text or pasted) and stop. Do not write anything from the JD alone.
 - **No JD?** Ask for it and stop.
-- Read both in full. Extract text from PDF/DOCX with any available tool (for example `pypdf`, `python-docx`, or `pdftotext`).
-- Do not ask anything else. Company, role and interview date come from the JD; if one is missing, write "not stated in the JD" and carry on. If the JD has no job title, name the role in 4 words or fewer from the JD's own wording and add "(no title in the JD)".
+- Read both in full. Extract text from PDF/DOCX with any available tool (for example `pypdf`, `python-docx`, or `pdftotext`). If you cannot open a file (no tools, a scanned image with no text), ask the user to paste the text and stop.
+- **Not a CV?** If the "CV" is a cover letter, a LinkedIn summary or a few lines, use it, but treat only what it states as evidence and say in the Snapshot that the evidence base is thin.
+- Do not ask anything else. Company, role and interview date come from the JD; if one is missing, write "not stated in the JD" and carry on. If the JD has no job title, name the role in 4 words or fewer from the JD's own wording and add "(no title in the JD)". If you do not know today's date, say so in the Eligibility "Dates" row instead of guessing.
+
+### Edge cases (defaults)
+
+- **JD or CV not in English:** write the pack in the language the user wrote to you in (English if unclear). Quote JD and CV lines in their original language with a short translation in brackets, for example "Kundenbetreuung (customer support)". If the JD requires a language the CV does not show, that row is Missing, never assumed.
+- **JD with no lists at all** (only prose): then, and only then, make one row per sentence that states a duty or requirement, in order, and say "(JD has no bulleted lists; rows taken from sentences)" under the match table.
+- **Very short CV or a fresher** (student, intern, graduate, career changer): coursework, projects, internships, volunteering and part-time jobs are valid evidence; rate them by the normal rules (a university project is a personal project: Partial, unless the JD line accepts academic or project work, as many entry-level JDs do). Fewer than 3 real selling points is allowed: list what exists and fill the rest with "Strength to build: ..." from the gap plan, labelled as such. Behavioural answers may draw on study, group projects or part-time work; never invent a workplace.
+- **Seniority:** match the question mix to the level. Internship or graduate: more fundamentals, motivation and learning questions. Senior, lead or manager: more questions on scope, trade-offs, stakeholders and leading others, and flag any answer where the CV shows doing the work but not leading it.
+- **Eligibility-only JDs** (a short posting listing only location, hours, equipment and pay): put those lines in Eligibility checks, score only the remaining lines, and if fewer than 3 rows are left say in the score reason that the score rests on very few rows. If no rows are left, write "No score: the JD lists no duties or skills to match" in the score box and skip the formula.
 
 ## 2. Hard rules
 
@@ -21,7 +33,7 @@ The candidate has one job description (JD), one CV and about 24 hours. Produce a
 3. Reasonable inference is allowed only when stated as inference (for example: "Hindi audio transcription work suggests working Hindi; confirm fluency").
 4. When the CV says *what* the candidate did but not *how*, do not make up the steps. Write the missing part as a bracketed prompt for the candidate to fill from memory, for example "[say how you kept quality up over 5.5 hours a day]". Use this sparingly; most of each answer must stand on CV facts. The exception is questions about the candidate's opinions or preferences (which tool they prefer, what they would change), which no CV can answer: give the answer a structure, put the opinion itself in brackets, anchor it to the nearest CV fact and add a Flag line.
 5. **Specific to this JD.** Every question, note and schedule block must connect to a requirement or clue in this JD. Cut anything that would fit any job.
-6. **No contact details in the pack:** no phone, email, home address, home city or home region, or the candidate's own profile links or social handles. Use the candidate's name only. Links to public learning resources in the gap plan are fine, and so are place names that are part of a CV fact (for example "evaluated local search results in <region>"), unless that place is the candidate's home city or home region: then leave the place out.
+6. **No contact details in the pack:** no phone, email, home address, home city or home region, or the candidate's own profile links or social handles. Use the candidate's name only. Links to public learning resources in the gap plan are fine, and so are place names that are part of a CV fact (for example "evaluated local search results in <region>"), unless that place is the candidate's home city or home region: then leave the place out. Places named in the JD itself (the job's location, the office) are fine even if they match the home city, as long as the pack does not say the candidate lives there.
 7. General knowledge in revision notes (how a tool or method works) is fine, but never present it as the candidate's experience.
 
 ## 3. Analyse before writing
@@ -31,7 +43,7 @@ The candidate has one job description (JD), one CV and about 24 hours. Produce a
    - Rows come only from lines in a list (bullets, or one requirement per line). Prose paragraphs about the role do not become rows; use them for the questions, revision notes and company angle.
    - Two exceptions: a line that is word-for-word the same as an earlier line (ignoring "the", "a", punctuation and capitals) is dropped; and if a whole list is restated under another heading (the same items in the same order, only reworded, for example "Qualifications" and then "Key Requirements"), use the first list only. In both cases the kept row gets "(also listed under …)".
    - A line offering alternatives ("one or more of: A, B, C", "relevant profiles include A, B, C", "experience in X or Y") is one row, rated on the candidate's best match. If the alternatives are listed as sub-bullets under a lead-in line, the lead-in and its sub-bullets are still one row.
-   - Tag each row **Must** (responsibilities and required/basic/minimum lines) or **Preferred** (only lines the JD marks optional: under a preferred/nice-to-have/bonus heading, or or a listed line containing "a plus", "ideally", "relevant profiles include", "beneficial but not required").
+   - Tag each row **Must** (responsibilities and required/basic/minimum lines) or **Preferred** (only lines the JD marks optional: under a preferred/nice-to-have/bonus heading, or a listed line containing "a plus", "ideally", "relevant profiles include", "beneficial but not required").
 2. **Pull out eligibility items** that the JD states and a CV normally does not show (residency, equipment, internet, availability, right to work, contract type, age). These go in a separate "Eligibility checks" list, are not rated and do not affect the score. Only list what the JD actually says or directly implies; if it has none, write one row saying so. Always add a "Dates" row: the JD's dates checked against today, or "No dates stated in the JD; confirm the role is still open".
 3. **Rate each remaining requirement** against the CV:
    - **Strong:** direct, specific evidence from a job, contract, client engagement or formal qualification (named role, task, tool or result), covering every part of the line.
@@ -40,7 +52,8 @@ The candidate has one job description (JD), one CV and about 24 hours. Produce a
    - Evidence only from the candidate's own channels, own business or personal projects is rated **Partial**, however large the numbers. Work delivered to paying clients through the candidate's own business is client engagement (it can be Strong); the business's own social channels are own channels (Partial). The exception is when the JD line itself accepts personal or self-directed work ("self-directed", "your own work", "personal projects"); then it can be Strong.
    - A line joining several things with "and" ("create and evaluate X") needs evidence for every part to be Strong; if only some parts are evidenced, it is Partial.
 4. **Match score (out of 100):** Strong = 1, Partial = 0.5, Missing = 0.
-   `score = 70 × (Must points ÷ Must count) + 30 × (Preferred points ÷ Preferred count)`, rounded. If there are fewer than 2 Preferred items, score every row as Must, `score = 100 × (points ÷ rows)`, so one row never carries 30% of the score. Never split or merge rows to change which formula applies. Give a reason of at most 30 words naming the biggest driver up and down.
+   `score = 70 × (Must points ÷ Must count) + 30 × (Preferred points ÷ Preferred count)`, rounded to the nearest whole number (.5 rounds up). If there are fewer than 2 Preferred items, score every row as Must, `score = 100 × (points ÷ rows)`, so one row never carries 30% of the score. Never split or merge rows to change which formula applies. Give a reason of at most 30 words naming the biggest driver up and down.
+   Worked example: 8 Must rows (5 Strong, 2 Partial, 1 Missing = 6 points) and 4 Preferred rows (1 Strong, 2 Partial, 1 Missing = 2 points): `70 × 6/8 + 30 × 2/4 = 52.5 + 15 = 67.5`, rounded to 68. With 9 rows and only 1 Preferred: all 9 rows score equally, `100 × points ÷ 9`.
 5. **Check dates.** Compare any dates in the JD (start date, deadline, interview window) with today and record the result in the Eligibility "Dates" row. A date that has passed is marked "already passed: confirm this is still open".
 6. **Read the hiring process.** If the JD describes how selection works (qualification test, assessment, take-home task, panel, case study), the pack prepares for that format, not only for a conversation. Say so in the Snapshot and plan the schedule around it, ending with a timed mock of that format.
 
@@ -51,7 +64,7 @@ Keep each item to one or two lines. The score reason sits in the page-1 score bo
 - The role in plain words (2 to 3 sentences, no JD jargon).
 - Seniority, read from the JD (title, years asked, scope). If unclear, say so.
 - How selection works, if the JD says.
-- Top 3 selling points: each one a CV fact tied to a JD requirement.
+- Top 3 selling points: each one a CV fact tied to a JD requirement (for a very short CV, see Edge cases).
 - Top 3 gaps: the most important Missing or Partial items. If there are fewer than 3, list them and fill the rest with the biggest risks in the selection process (for example "no GitHub link yet"), labelled as risks.
 
 ### 2. JD-to-CV match table
@@ -83,6 +96,8 @@ An hour-by-hour plan from "now" (Hour 0) to the interview (Hour 24), including m
 
 Everything needed is in this file. A helper script may or may not be present; the pack must get built either way.
 
+**Choose the output first.** If you can run Python and save files, build the DOCX and PDF below. If you cannot (for example, this file was pasted into a chat app with no code tool), skip straight to **Markdown output** at the end of this section; do not describe code you cannot run.
+
 File names: `<company>-<role>-prep-pack.docx` and `.pdf`, lower case with hyphens, short (for example `acme-data-analyst-prep-pack.docx`). Save them in the folder the user names; if they name none, the current working folder.
 
 **Install (once):**
@@ -105,13 +120,13 @@ Then convert to PDF, trying in order: `soffice --headless --convert-to pdf <file
 
 **Optional shortcut:** if `scripts/build_pack.py` exists next to this file, you can put the content in a JSON file shaped like `examples/*-content.json` and run `python scripts/build_pack.py content.json --out .` instead. It applies the layout above, recomputes the score, runs the quality checks and makes the PDF. Each gap plan row's `requirement` must repeat its match table row's text exactly; its `item` is the short label printed in the Gap column. For a first stage with no human, set `company_angle.questions_heading` and `company_angle.questions_note`. The rules in this file win over the script: if the script cannot produce something this file requires, fix the content or build the DOCX yourself, and convert to PDF after the last edit. If the script or the example is missing, ignore this and use the default.
 
-**Last resort:** if no code can be run at all, output the full pack as Markdown in the same section order and tell the user the DOCX/PDF could not be generated here.
+**Markdown output:** if no code can be run, output the full pack as Markdown: a `#` title line, the score as "**Match score: N / 100**" with the reason and formula, then the seven sections as `##` headings in the same order, tables as Markdown tables with a Rating column, questions as `### Q1. ...` with **Situation/Task/Action/Result** labels, "Flag:" and "CV source:" lines, and the checklist as `- [ ]` items. Start with one line telling the user the DOCX/PDF could not be generated here and that they can paste the Markdown into Word or Google Docs.
 
 ## 6. Quality checks before handing over
 
 - All seven sections present, in order.
 - Score matches the formula and the table.
-- Exactly 3 selling points, 3 gaps, 5 questions to ask; 13 to 17 interview questions across all three groups.
+- Exactly 3 selling points (labelled "Strength to build" items count for a very short CV), 3 gaps, 5 questions to ask; 13 to 17 interview questions across all three groups.
 - Every answer has a CV source; no number, employer or tool appears that is not in the CV.
 - Re-read every selling point and answer against its CV source: no verb or scope stronger than the CV's own words.
 - Every Missing/Partial row in the match table has a gap plan row.
@@ -122,4 +137,4 @@ Then reply with the two file names, the match score with its reason, and the top
 
 ## Reference output (optional)
 
-If the `examples/` folder is present, `telus-digital-senior-rater-prep-pack.pdf` is a finished pack for a TELUS Digital Senior Rater JD: match its depth, tone and layout. Place names in it are replaced with [City]/[State] for publication only; in real packs follow hard rule 6. This file alone is enough to build a pack without it.
+If the `examples/` folder is present, `telus-digital-senior-rater-prep-pack.pdf` is a finished pack for a TELUS Digital Senior Rater JD: match its depth, tone and layout. The candidate's name and place names in it are replaced with placeholders for publication only; in real packs use the candidate's name and follow hard rule 6. This file alone is enough to build a pack without it.

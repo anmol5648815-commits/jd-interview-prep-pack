@@ -1,0 +1,47 @@
+
+== 01-tech-backend-engineer
+  PASS  DOCX and PDF exist
+  PASS  All 7 sections present, in order  ([537, 2193, 5353, 16878, 20386, 22376, 23891])
+  PASS  Score matches formula  (formula 55.56 -> 56, content 56)
+  PASS  Score printed on page 1
+  PASS  3 selling points, 3 gaps, 5 questions to ask
+  PASS  13-17 questions in all three groups  (15)
+  PASS  Every answer has a CV source
+  PASS  STAR answers have all four parts  (7 STAR answers)
+  PASS  Every Partial/Missing row has a gap plan row  (7 weak rows)
+  PASS  No contact details or home location in the PDF
+  PASS  No email, phone or profile URL pattern in the PDF
+  PASS  Every number in claims appears in the CV or JD
+  PASS  Schedule runs Hour 0 to Hour 24 with a checklist
+
+== 02-non-tech-assistant-store-manager
+  PASS  DOCX and PDF exist
+  PASS  All 7 sections present, in order  ([563, 2032, 4584, 13786, 16233, 17458, 18953])
+  PASS  Score matches formula  (formula 66.25 -> 66, content 66)
+  PASS  Score printed on page 1
+  PASS  3 selling points, 3 gaps, 5 questions to ask
+  PASS  13-17 questions in all three groups  (15)
+  PASS  Every answer has a CV source
+  PASS  STAR answers have all four parts  (6 STAR answers)
+  PASS  Every Partial/Missing row has a gap plan row  (5 weak rows)
+  PASS  No contact details or home location in the PDF
+  PASS  No email, phone or profile URL pattern in the PDF
+  PASS  Every number in claims appears in the CV or JD
+  PASS  Schedule runs Hour 0 to Hour 24 with a checklist
+
+== 03-fresher-data-analyst-intern
+  PASS  DOCX and PDF exist
+  PASS  All 7 sections present, in order  ([550, 2040, 4696, 14101, 16530, 18160, 19619])
+  PASS  Score matches formula  (formula 52.50 -> 53, content 53)
+  PASS  Score printed on page 1
+  PASS  3 selling points, 3 gaps, 5 questions to ask
+  PASS  13-17 questions in all three groups  (15)
+  PASS  Every answer has a CV source
+  PASS  STAR answers have all four parts  (5 STAR answers)
+  PASS  Every Partial/Missing row has a gap plan row  (7 weak rows)
+  PASS  No contact details or home location in the PDF
+  PASS  No email, phone or profile URL pattern in the PDF
+  PASS  Every number in claims appears in the CV or JD
+  PASS  Schedule runs Hour 0 to Hour 24 with a checklist
+
+All checks passed.

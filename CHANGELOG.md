@@ -1,6 +1,6 @@
 # Changelog
 
-Changes to `SKILL.md` (and the helper script) made after the first draft, during testing.
+Changes to `SKILL.md` (and the helper script) made after the first draft. Every entry comes from a test run or a review that found a problem. Newest version at the bottom.
 
 ## v1.1: before testing (reviewer feedback at Checkpoint 2)
 
@@ -93,3 +93,23 @@ The final JD 2 run applied the restated-list rule correctly: 3 rows, 50/100, no 
 |---|---|
 | The final JD 2 pack said the candidate "compared tools across 210+ hours of live teaching"; the CV only says he *teaches* those tools. The reference example had similar upgrades ("understand how AI systems fail from the inside", "I write for a living", "you already do this job"). | New hard rule 2, **Restate, never upgrade**: selling points, match evidence and answers use the CV's own verbs and scope (teaching is not comparing, "contributed" is not "led", a list of tools is not a ranking). Each claim is checked against its CV line and cut back or marked as inference. New quality check: re-read every selling point and answer against its CV source. |
 | | The JD 2 test pack and the TELUS example were corrected and rebuilt (scores unchanged: 50 and 78). |
+
+## v1.9: production-ready release (audit and three new test runs)
+
+Three new runs on fictional JD + CV pairs (tech, non-tech retail, fresher intern) are in `examples/`, with pass/fail per check in `examples/README.md`.
+
+| Problem | Fix |
+|---|---|
+| **Script bug:** `build_pack.py` used Python's `round()`, which rounds 52.5 down to 52. The fresher test landed exactly on 52.5. | Score now rounds half up; SKILL.md says ".5 rounds up". |
+| Claude.ai's skill upload limits the description to 200 characters; the old one was 616. | Description cut to 187 characters, keeping what it does and the trigger phrases ("interview prep", "prepare me for this job", "I have an interview tomorrow", "JD and CV"). Added `license: MIT` and `metadata.version`. |
+| Typo "or or" in the Must/Preferred tagging rule. | Fixed. |
+| No rules for a non-English JD, a JD with no lists, a very short or fresher CV, senior vs intern question mix, or a posting that is mostly eligibility lines. | New "Edge cases (defaults)" section in step 1. |
+| "Exactly 3 selling points" was impossible for a very short CV. | Fewer real selling points allowed, topped up with labelled "Strength to build" items. |
+| When pasted into a chat app with no code tool, the Markdown fallback was a one-line "last resort". | The build step now chooses the output first and gives an exact Markdown layout. |
+| If a file can't be opened, or today's date is unknown, the skill had no default. | Ask the user to paste the text; say the date is unknown instead of guessing. |
+| Test run 02 printed the candidate's home city inside a CV fact ("Leeds Scouts"), against hard rule 6. The job itself was in the same city, which the rule didn't address. | Pack fixed. Rule 6 now says places named in the JD (the job's location) are fine. |
+| Re-reading answers against their CV lines found five small upgrades across the three runs (for example "pagination is everyday work"). | Fixed in the packs. The existing "restate, never upgrade" rule covered them; no rule change needed. |
+| No worked example of the score formula. | Added one under step 3.4. |
+| The reference example printed the author's real name. | Replaced with "Sample Candidate" and rebuilt (score unchanged: 78). PDF creation dates stripped from all example PDFs. |
+
+Repo: MIT LICENSE, CONTRIBUTING.md, issue templates (bug, feature, share your result), PR template, `.gitignore`, `.gitattributes`, `tests/verify_examples.py`, a new README with quick start for Claude.ai, Claude Code and any other LLM, a social preview image and a launch kit in `docs/`. CHANGELOG moved to the repo root.

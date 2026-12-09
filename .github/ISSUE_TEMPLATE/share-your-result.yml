@@ -1,0 +1,36 @@
+name: Share your result
+description: Tell us how a prep pack worked for you, or how it ran in another LLM.
+labels: [result]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing! **Remove all personal details** (name, contacts, employer names if you prefer) before posting. Don't attach a real CV or pack.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you run it?
+      options: [Claude Code, Claude.ai, ChatGPT, Qwen, Gemini, Other]
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Kind of role
+      placeholder: "e.g. junior data analyst, nurse, product manager"
+  - type: dropdown
+    id: output
+    attributes:
+      label: What did you get?
+      options: [DOCX and PDF, Markdown only, It didn't work]
+  - type: textarea
+    id: helpful
+    attributes:
+      label: What helped, and what was wrong or missing?
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Interview outcome (optional)
+      options: [Prefer not to say, Moved to next round, Got an offer, Didn't progress, Still waiting]

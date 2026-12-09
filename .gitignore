@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Office lock and temp files
+~$*
+.~lock.*#
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Your own prep packs and inputs: keep real CVs out of the repo
+my-*/
+private/
+*.local.*
+
+# Release build output
+dist/

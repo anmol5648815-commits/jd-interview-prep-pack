@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a new rule, section or output format.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the interview situation or JD type the skill handles badly today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change?
+      description: If it's a rule for SKILL.md, write the rule and one example.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Fits the skill's principles
+      options:
+        - label: It doesn't ask the skill to invent facts that aren't in the CV.
+          required: true
