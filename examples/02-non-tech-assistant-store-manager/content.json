@@ -1,0 +1,118 @@
+{
+  "candidate": "Marcus Okafor",
+  "company": "Fernhill Outdoor Co.",
+  "role": "Assistant Store Manager",
+  "role_slug": "assistant-store-manager",
+  "prepared_on": "10 December 2026",
+  "snapshot": {
+    "role_plain": "You would be second in charge of an outdoor-gear shop: opening and closing, running the shop floor team on shift, handling stock and complaints, and helping the store hit its weekly sales.",
+    "seniority": "First-line management: the JD asks for at least 1 year of supervisory experience and leading 6 to 10 people on shift, reporting to the Store Manager.",
+    "selection_process": "An interview with the Store Manager, plus a 20-minute role-play of a customer complaint on the shop floor. This pack prepares you for that role-play as well as the interview.",
+    "score_reason": "Up: opening, closing, cash reports, complaints and two and a half years as a café shift supervisor. Down: no sales targets or visual merchandising, and smaller teams and stock work than the JD asks.",
+    "selling_points": [
+      "Shift Supervisor at Hollin Coffee since June 2024: you open and close, count tills and complete the end-of-day cash report, which is the JD's first duty.",
+      "You handle customer complaints and refunds as a shift supervisor: direct preparation for the 20-minute complaint role-play.",
+      "Scouts Weekend Leader since 2021, leading camping and hill-walking trips, plus a Scouts First Aid certificate valid to 2027: both JD bonus points."
+    ],
+    "gaps": [
+      "Sales targets: Missing. Nothing on the CV shows working to a sales target or reporting results.",
+      "Visual merchandising: Missing. No display or brand-standards work on the CV.",
+      "Team size and stock control: Partial. You run shifts of up to 5 (JD: 6 to 10) and place weekly stock orders, but the CV shows no deliveries or stock counts."
+    ]
+  },
+  "match_score": 66,
+  "match_table": [
+    {"requirement": "Open and close the store, including cash handling and end-of-day reconciliation.", "type": "Must", "evidence": "Hollin Coffee, Shift Supervisor: 'Open and close the café; count tills and complete the end-of-day cash report.'", "rating": "Strong"},
+    {"requirement": "Lead a team of 6 to 10 sales associates on shift, including scheduling breaks and coaching.", "type": "Must", "evidence": "Hollin Coffee: 'Run shifts of up to 5 staff' and 'Trained 4 new baristas.' Smaller team; break scheduling not stated.", "rating": "Partial"},
+    {"requirement": "Deliver excellent customer service and resolve customer complaints.", "type": "Must", "evidence": "Hollin Coffee, Shift Supervisor: 'Handle customer complaints and refunds.' Barista: 'Served 300+ customers a day at peak times.'", "rating": "Strong"},
+    {"requirement": "Manage stock deliveries, replenishment and monthly stock counts.", "type": "Must", "evidence": "Hollin Coffee: 'Place weekly stock orders for milk, coffee and pastries.' Excel stock sheets listed under skills. Deliveries and stock counts not stated.", "rating": "Partial"},
+    {"requirement": "Hit weekly sales targets and report results to the Store Manager.", "type": "Must", "evidence": "No evidence in CV.", "rating": "Missing"},
+    {"requirement": "Keep visual merchandising to brand standards.", "type": "Must", "evidence": "No evidence in CV.", "rating": "Missing"},
+    {"requirement": "At least 1 year of supervisory experience in retail or hospitality.", "type": "Must", "evidence": "Hollin Coffee (café chain), Shift Supervisor, June 2024 to present: about two and a half years in hospitality.", "rating": "Strong"},
+    {"requirement": "Confident with POS systems and basic Excel.", "type": "Must", "evidence": "Barista: 'Used Square POS.' Skills: 'Microsoft Excel (staff rotas and stock sheets).'", "rating": "Strong"},
+    {"requirement": "Knowledge of outdoor gear (hiking, camping, climbing).", "type": "Preferred", "evidence": "Scouts, Weekend Leader (volunteer): 'Lead camping and hill-walking trips for groups of 12 young people.' Volunteering, not paid work; no climbing stated.", "rating": "Partial"},
+    {"requirement": "First aid certificate.", "type": "Preferred", "evidence": "Qualifications: 'Scouts First Aid certificate (valid to 2027).'", "rating": "Strong"}
+  ],
+  "eligibility": [
+    {"item": "Flexible availability, including weekends and bank holidays", "note": "Not shown on the CV (your Scouts trips are at weekends). Decide honestly what you can offer and say it clearly."},
+    {"item": "Permanent contract, 40 hours a week", "note": "Confirm this suits you and when you could start given any notice period at Hollin Coffee."},
+    {"item": "Dates", "note": "The JD gives a start date of 1 December 2026. Today is 10 December 2026, so that date has already passed: confirm this is still open and ask what start date they now expect."}
+  ],
+  "questions": [
+    {"category": "Technical", "question": "Talk us through how you close the till and reconcile the day's takings.", "why_asked": "JD: open and close the store, including cash handling and end-of-day reconciliation.", "answer": {"S": "As Shift Supervisor at Hollin Coffee I open and close the café.", "T": "At close, the takings have to match what the system says.", "A": "I count the tills and complete the end-of-day cash report. [Describe your exact steps, and what you do if the count is over or short.]", "R": "[Say what happens with your reports, for example how often they balance or what you do with a discrepancy.]"}, "cv_source": "Hollin Coffee, Shift Supervisor: 'Open and close the café; count tills and complete the end-of-day cash report.'"},
+    {"category": "Technical", "question": "How would you run a monthly stock count without closing the shop?", "why_asked": "JD: manage stock deliveries, replenishment and monthly stock counts.", "answer": "Direct answer: split the shop into zones, count a zone at a time in quiet hours, use two people for high-value items, freeze deliveries into a counted zone until it is done, and investigate big differences before signing off. CV example: at Hollin Coffee I place the weekly stock orders for milk, coffee and pastries and keep stock sheets in Excel. [Say how you decide how much to order.]", "flag": "The CV shows weekly ordering, not stock counts or deliveries. Say that honestly.", "cv_source": "Hollin Coffee: 'Place weekly stock orders for milk, coffee and pastries'; Skills: 'Microsoft Excel (staff rotas and stock sheets).'"},
+    {"category": "Technical", "question": "What would you check when a delivery arrives?", "why_asked": "JD: manage stock deliveries and replenishment.", "answer": "Direct answer: count the boxes against the delivery note before signing, note any damage, check the items against the order, get it off the shop floor quickly, and replenish the best sellers first. Honest note: at Hollin Coffee I place weekly stock orders; I haven't run deliveries for a shop.", "flag": "No delivery experience on the CV; adjacent only.", "cv_source": "Hollin Coffee: 'Place weekly stock orders for milk, coffee and pastries.'"},
+    {"category": "Technical", "question": "How comfortable are you with our tills and with Excel?", "why_asked": "JD: confident with POS systems and basic Excel.", "answer": "I used Square POS as a barista at Hollin Coffee, serving 300+ customers a day at peak times, and I use Excel for staff rotas and stock sheets. [Give one thing you set up in Excel, such as the rota layout.]", "cv_source": "Barista: 'Used Square POS'; Skills: 'Microsoft Excel (staff rotas and stock sheets).'"},
+    {"category": "Technical", "question": "What makes a good shop display?", "why_asked": "JD: keep visual merchandising to brand standards.", "answer": "Honest answer: I haven't done visual merchandising yet. My understanding: keep displays full, tidy and priced, put the best sellers and new lines where people walk in, group things that sell together (boots with socks and waterproofing), and follow the brand's planogram. I'd want to learn Fernhill's standards from the Store Manager.", "flag": "No evidence in the CV. Do not bluff.", "cv_source": "No CV line covers merchandising."},
+    {"category": "Role-specific", "question": "Role-play: a customer says their new walking boots leaked on the first walk and they want a refund. Handle it.", "why_asked": "The selection includes a 20-minute complaint role-play; JD: resolve customer complaints.", "answer": "Direct answer: listen without interrupting, thank them for coming back, look at the boots and the receipt, explain the options under the returns policy (refund, exchange or sending the boots for assessment), agree what happens next and by when, and keep it calm and on the customer's side. CV example: as Shift Supervisor at Hollin Coffee I handle customer complaints and refunds. [Have one real complaint you resolved ready as a story.]", "cv_source": "Hollin Coffee, Shift Supervisor: 'Handle customer complaints and refunds.'"},
+    {"category": "Role-specific", "question": "How would you lead a shift of 8 sales associates on a busy Saturday?", "why_asked": "JD: lead a team of 6 to 10 sales associates on shift, including scheduling breaks and coaching.", "answer": {"S": "At Hollin Coffee I run shifts of up to 5 staff.", "T": "Keep the floor covered and service fast at peak times.", "A": "I plan who does what before the doors open and keep an eye on the queue. [Say how you handle breaks and cover now.] With 8 people I would add zones (footwear, camping, tills) and stagger breaks around the busiest hours.", "R": "[A result you can honestly state from a busy shift.]"}, "flag": "Team size on the CV is up to 5, not 6 to 10; break scheduling is not stated. Fill the brackets from memory.", "cv_source": "Hollin Coffee: 'Run shifts of up to 5 staff.'"},
+    {"category": "Role-specific", "question": "How would you help the store hit its weekly sales target?", "why_asked": "JD: hit weekly sales targets and report results to the Store Manager.", "answer": "Honest answer: I haven't worked to a sales target yet. The closest is serving 300+ customers a day as a barista and running busy café shifts. My approach: know the target and the day's share of it, brief the team at the start of the shift, check progress at midday, push add-ons that help the customer (socks with boots), and report the numbers and reasons to the Store Manager at close.", "flag": "No sales-target evidence on the CV.", "cv_source": "Barista: 'Served 300+ customers a day at peak times.' No sales target line on the CV."},
+    {"category": "Role-specific", "question": "A customer asks which tent to buy for a first camping trip. How do you help?", "why_asked": "JD bonus: knowledge of outdoor gear; Fernhill expects honest, expert advice.", "answer": "Direct answer: ask where and when they are going, how many people, how they travel (car or carrying it), and their budget; then show two or three options and explain the trade-off (weight, ease of pitching, weather rating). CV example: as a Scouts Weekend Leader since 2021 I lead camping and hill-walking trips for groups of 12 young people. [Mention kit you have used and what you learned about it.]", "flag": "Outdoor knowledge comes from volunteering, not paid retail work.", "cv_source": "Scouts, Weekend Leader: 'Lead camping and hill-walking trips for groups of 12 young people.'"},
+    {"category": "Role-specific", "question": "How do you train a new team member?", "why_asked": "JD: coaching sales associates.", "answer": {"S": "As Shift Supervisor at Hollin Coffee I have trained new baristas.", "T": "[Say what a new starter needed to learn.]", "A": "I trained 4 new baristas. [Say how: showing first, then letting them try with you nearby, then checking in.]", "R": "[What happened to them, for example working shifts on their own.]"}, "cv_source": "Hollin Coffee, Shift Supervisor: 'Trained 4 new baristas.'"},
+    {"category": "Behavioural", "question": "Tell us about a time you kept calm under pressure.", "why_asked": "Busy store; JD: customer service and complaints.", "answer": {"S": "As a barista at Hollin Coffee, peak times meant serving 300+ customers a day.", "T": "Keep service quick and friendly while the queue built up.", "A": "[Describe one specific rush: what went wrong and what you did.]", "R": "[The outcome.]"}, "flag": "The specific story is a fill-in; use a real one.", "cv_source": "Barista: 'Served 300+ customers a day at peak times.' Profile: 'Calm under pressure.'"},
+    {"category": "Behavioural", "question": "Tell us about a time you had to deal with a team member who wasn't pulling their weight.", "why_asked": "JD: lead a team on shift.", "answer": {"S": "I run shifts of up to 5 staff at Hollin Coffee.", "T": "[Describe the situation with one team member, without names.]", "A": "[What you said and did.]", "R": "[What changed.]"}, "flag": "The story itself is a fill-in; prepare a true one.", "cv_source": "Hollin Coffee: 'Run shifts of up to 5 staff.'"},
+    {"category": "Behavioural", "question": "Why do you want to move from a café into retail?", "why_asked": "Motivation; the JD accepts retail or hospitality experience.", "answer": "Structure: what you enjoy in your current job (running shifts, dealing with people), why outdoor retail (you have led camping and hill-walking trips with the Scouts since 2021), and what you would bring (opening and closing, cash, complaints). [Put your own honest reason in here.]", "flag": "Motivation is your opinion; the CV can only anchor it.", "cv_source": "Hollin Coffee, Shift Supervisor; Scouts, Weekend Leader."},
+    {"category": "Behavioural", "question": "Tell us about a time you looked after people's safety.", "why_asked": "JD bonus: first aid certificate.", "answer": {"S": "As a Scouts Weekend Leader I lead camping and hill-walking trips for groups of 12 young people.", "T": "Keep the group safe outdoors.", "A": "I hold a Scouts First Aid certificate, valid to 2027. [Describe how you plan a trip safely, or a time you used first aid.]", "R": "[The outcome.]"}, "cv_source": "Scouts, Weekend Leader; Qualifications: 'Scouts First Aid certificate (valid to 2027).'"},
+    {"category": "Behavioural", "question": "What would your current manager say you need to improve?", "why_asked": "Self-awareness; common Store Manager question.", "answer": "[Give a real, minor area you are working on, and what you are doing about it. Do not invent feedback.]", "flag": "No CV evidence; this must come from you.", "cv_source": "No CV line; personal reflection."}
+  ],
+  "revision_notes": [
+    {"topic": "Cash handling and reconciliation", "summary": "End-of-day reconciliation compares the cash, card and voucher totals with the till report, explains any difference and secures the cash. Shops track 'overs and shorts' closely.", "bullets": ["Your step-by-step close.", "What you do if the till is short.", "Float, banking and safe procedures.", "Two-person counts for security.", "Refund controls."], "cv_link": "Hollin Coffee: count tills, end-of-day cash report."},
+    {"topic": "Handling complaints (for the role-play)", "summary": "A common structure is listen, apologise for the experience, ask questions, offer options within policy, agree next steps, follow up. Know the basics of UK consumer rights for faulty goods.", "bullets": ["Stay calm when the customer is angry.", "Know when to refund, exchange or repair.", "Never argue about the facts in front of other customers.", "When to involve the Store Manager.", "Close by checking the customer is satisfied."], "cv_link": "Hollin Coffee: handle customer complaints and refunds."},
+    {"topic": "Stock control", "summary": "Retail stock control covers receiving deliveries, moving stock to the floor (replenishment), and counting stock to find shrinkage (loss, theft, errors).", "bullets": ["Checking a delivery against its note.", "First in, first out and best sellers first.", "Cycle counts vs full counts.", "What shrinkage is and how to cut it.", "Using a stock sheet or system."], "cv_link": "Hollin Coffee: weekly stock orders; Excel stock sheets."},
+    {"topic": "Sales targets and KPIs", "summary": "Shops track sales against target, footfall, conversion (share of visitors who buy) and average transaction value. A shift leader influences these through staffing, service and add-on sales.", "bullets": ["Conversion and average transaction value.", "Breaking a weekly target into daily ones.", "Briefing the team on targets.", "Reporting results and reasons.", "Ethical add-on selling."], "cv_link": "New to you: see gap plan."},
+    {"topic": "Visual merchandising", "summary": "Arranging products and displays to brand standards so the shop is easy to shop and the right products are seen first.", "bullets": ["Planograms.", "Focal points and the entrance zone.", "Grouping related products.", "Keeping displays full and priced.", "Seasonal changes (winter waterproofs, summer tents)."], "cv_link": "New to you: see gap plan."}
+  ],
+  "gap_plan": [
+    {"requirement": "Lead a team of 6 to 10 sales associates on shift, including scheduling breaks and coaching.", "item": "Larger team, breaks", "rating": "Partial", "say": "\"I run shifts of up to 5 and have trained 4 new baristas. Leading 6 to 10 is a step up I'm ready for.\"", "tonight": "Write a break plan for 8 people on a 9-to-5:30 Saturday shift, keeping the tills covered at lunchtime."},
+    {"requirement": "Manage stock deliveries, replenishment and monthly stock counts.", "item": "Deliveries and stock counts", "rating": "Partial", "say": "\"I place weekly stock orders at the café; I haven't run deliveries or full stock counts yet.\"", "tonight": "Read a short guide to retail stock counts and shrinkage, then answer Q2 and Q3 aloud."},
+    {"requirement": "Hit weekly sales targets and report results to the Store Manager.", "item": "Sales targets", "rating": "Missing", "say": "\"I haven't worked to a sales target yet. Here's how I'd approach it...\" then the steps from Q8.", "tonight": "Learn conversion and average transaction value; practise Q8 aloud twice."},
+    {"requirement": "Keep visual merchandising to brand standards.", "item": "Visual merchandising", "rating": "Missing", "say": "\"I haven't done merchandising yet; I'd learn your standards quickly.\"", "tonight": "Visit or browse an outdoor-gear shop's website and note how they group boots, socks and waterproofs."},
+    {"requirement": "Knowledge of outdoor gear (hiking, camping, climbing).", "item": "Outdoor gear", "rating": "Partial", "say": "\"I've led camping and hill-walking trips with the Scouts since 2021. I'm less familiar with climbing kit.\"", "tonight": "Covered by the task for Visual merchandising: note product types and price ranges while you browse."}
+  ],
+  "company_angle": {
+    "research": [
+      {"clue": "Independent retailer with 14 stores across the north of England", "research": "Look at Fernhill's website and the Leeds store: what they sell, price points and any reviews."},
+      {"clue": "'Honest, expert advice'", "research": "Read customer reviews for mentions of advice and service; it tells you what they reward."},
+      {"clue": "Walking boots, tents, climbing kit and waterproofs", "research": "Learn the basics of each category, especially climbing kit, which your CV does not cover."},
+      {"clue": "Weekly sales targets", "research": "Prepare to ask how targets are set and shared with the team."},
+      {"clue": "Complaint role-play", "research": "Check Fernhill's returns policy online so your role-play answer fits it."}
+    ],
+    "questions_to_ask": [
+      {"question": "How are weekly sales targets set for the Leeds store, and how does the team see progress during the week?", "why": "JD: hit weekly sales targets."},
+      {"question": "What training do new staff get on the products, especially climbing kit?", "why": "JD: honest, expert advice; outdoor-gear knowledge is a bonus."},
+      {"question": "What does a typical weekend shift look like in team size and footfall?", "why": "JD: lead 6 to 10 associates; flexible weekend availability."},
+      {"question": "Since the advertised start date of 1 December has passed, what start date are you now planning for?", "why": "JD start date has already passed."},
+      {"question": "What would a great first three months look like for your Assistant Store Manager?", "why": "Shows how success is judged in the role."}
+    ]
+  },
+  "schedule": [
+    {"time": "Hour 0 to Hour 0.5", "block": "Orient", "tasks": "Read the Snapshot and match table. Decide your honest weekend and bank holiday availability, and your start date (eligibility checks)."},
+    {"time": "Hour 0.5 to Hour 2", "block": "Biggest gaps", "tasks": "Sales targets: revision note 4, then Q8 aloud twice. Visual merchandising: revision note 5 and the gap plan task."},
+    {"time": "Hour 2 to Hour 2.5", "block": "Break and meal", "tasks": "Eat."},
+    {"time": "Hour 2.5 to Hour 4", "block": "Team and stock", "tasks": "Break plan for 8 people (gap plan). Stock control revision note, then Q2 and Q3 aloud."},
+    {"time": "Hour 4 to Hour 5", "block": "Role-play preparation", "tasks": "Revision note on complaints; read Fernhill's returns policy; write your opening and closing lines."},
+    {"time": "Hour 5 to Hour 5.5", "block": "Break", "tasks": "Walk."},
+    {"time": "Hour 5.5 to Hour 7", "block": "Product knowledge", "tasks": "Browse outdoor-gear categories (boots, tents, waterproofs, climbing); note three things about each."},
+    {"time": "Hour 7 to Hour 8", "block": "Meal", "tasks": "Dinner."},
+    {"time": "Hour 8 to Hour 10", "block": "Answers out loud and company research", "tasks": "Fill every bracket in Q1 to Q15 with true details, then say each answer aloud once. Research Fernhill using section 6; write your 5 questions on a card."},
+    {"time": "Hour 10 to Hour 10.5", "block": "Wind down", "tasks": "Lay out clothes and documents (first aid certificate). No screens."},
+    {"time": "Hour 10.5 to Hour 18.5", "block": "Sleep", "tasks": "8 hours of sleep, waking 5.5 hours before the interview."},
+    {"time": "Hour 18.5 to Hour 19.5", "block": "Breakfast and light review", "tasks": "Re-read selling points and gaps."},
+    {"time": "Hour 19.5 to Hour 21", "block": "Timed mock of the real format", "tasks": "Ask a friend to play an angry customer for 20 minutes (leaking boots, then a missing refund); record it on your phone and watch it back. Then run Q6 to Q8 as a mock interview."},
+    {"time": "Hour 21 to Hour 23", "block": "Rest and travel", "tasks": "Eat, travel to the store, arrive early."},
+    {"time": "Hour 23 to Hour 23.5", "block": "Final review", "tasks": "Work through the 30-minute checklist."},
+    {"time": "Hour 23.5 to Hour 24", "block": "Settle", "tasks": "Water, breathe, go in 5 minutes early."}
+  ],
+  "final_checklist": [
+    "I can say my three selling points in one breath each.",
+    "I know my complaint role-play steps: listen, apologise, ask, options, next steps.",
+    "I can explain my till-closing routine step by step.",
+    "I have an honest answer ready on sales targets.",
+    "I have an honest answer ready on visual merchandising.",
+    "Every bracket in Q1 to Q15 is filled with a true detail.",
+    "I know my weekend and bank holiday availability and my start date.",
+    "I have my 5 questions to ask written down.",
+    "I have my first aid certificate with me.",
+    "I know the route and will arrive 10 minutes early."
+  ]
+}

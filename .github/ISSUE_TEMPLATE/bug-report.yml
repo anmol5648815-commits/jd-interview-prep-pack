@@ -1,0 +1,47 @@
+name: Bug report
+description: The skill broke a rule, produced a wrong score, or failed to build the DOCX/PDF.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before posting:** remove your name, phone, email, address and employer details from anything you paste. Never attach a real CV.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you run it?
+      options: [Claude Code, Claude.ai, ChatGPT, Qwen, Gemini, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version
+      description: From the `metadata.version` line at the top of SKILL.md.
+      placeholder: "1.9"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - Invented a CV fact or upgraded a verb
+        - Contact details or home city appeared in the pack
+        - Score doesn't match the formula or the table
+        - Wrong rows in the match table (split, merged, missing)
+        - A section is missing or out of order
+        - DOCX/PDF did not build
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what should have happened?
+      description: Quote the exact line from the pack and the JD/CV line it should have come from (anonymised).
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output (if the build failed)
+      render: text

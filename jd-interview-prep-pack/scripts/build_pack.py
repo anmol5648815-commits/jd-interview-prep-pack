@@ -12,6 +12,7 @@ The content JSON format is shown in ../examples/telus-digital-senior-rater-conte
 
 import argparse
 import json
+import math
 import os
 import re
 import shutil
@@ -59,10 +60,13 @@ def compute_score(rows):
             return None
         return sum(RATING_POINTS.get(r["rating"].lower(), 0) for r in items) / len(items)
 
+    def half_up(x):  # 52.5 -> 53 (Python's round() would give 52)
+        return int(math.floor(x + 0.5 + 1e-9))
+
     if len(pref) < 2:  # too few Preferred rows to carry 30%: score all rows as Must
-        return round(100 * ratio(rows))
+        return half_up(100 * ratio(rows))
     m, p = ratio(must), ratio(pref)
-    return round(70 * m + 30 * p)
+    return half_up(70 * m + 30 * p)
 
 
 def all_text(obj):

@@ -1,0 +1,528 @@
+{
+  "candidate": "Priya Raman",
+  "company": "Larkspur Freight",
+  "role": "Backend Engineer (Python)",
+  "role_slug": "backend-engineer",
+  "prepared_on": "10 December 2026",
+  "snapshot": {
+    "role_plain": "You would build and run the Python APIs behind a freight booking and tracking platform used by 400 haulage firms. The job covers writing the code, testing it, shipping it to AWS and helping when production breaks.",
+    "seniority": "Mid-level: the JD asks for 3+ years of professional backend experience and joins you to a platform team of 9. No lead duties are listed.",
+    "selection_process": "Three stages: a 30-minute recruiter call, a 90-minute live Python coding exercise, then a system design interview with two platform engineers. This pack prepares you for the live coding and the design interview, not only for conversation.",
+    "score_reason": "Up: Django REST APIs, pytest work and PostgreSQL tuning at Brightloop match the core duties. Down: no on-call or incident evidence, and no Kafka, Kubernetes or monitoring examples.",
+    "selling_points": [
+      "Built and maintained Django REST Framework APIs for an invoicing product used by 1,200 business customers (Brightloop): the JD's first duty.",
+      "Raised billing-service test coverage from 48% to 81% with pytest unit and integration tests, and took part in weekly code reviews (Brightloop): matches 'write automated tests and take part in code review'.",
+      "Cut a PostgreSQL report query from 40 seconds to 3 seconds by adding indexes (Brightloop): direct evidence for 'efficient SQL for PostgreSQL'."
+    ],
+    "gaps": [
+      "On-call and production incidents: Missing. Nothing on the CV shows being on call or resolving an incident.",
+      "Monitoring on AWS: Partial. You deployed to AWS ECS through GitHub Actions, but CloudWatch is only listed as a skill, with no example.",
+      "Event streaming and Kubernetes (Preferred): Missing. Your deployments ran on ECS, not Kubernetes, and the CV names no Kafka or queue work."
+    ]
+  },
+  "match_score": 56,
+  "match_table": [
+    {
+      "requirement": "Design, build and maintain REST APIs in Python (FastAPI or Django).",
+      "type": "Must",
+      "evidence": "Brightloop, Software Engineer: 'Built and maintained REST APIs in Python (Django REST Framework) for an invoicing product used by 1,200 business customers.'",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Write automated tests and take part in code review.",
+      "type": "Must",
+      "evidence": "Brightloop: 'Wrote pytest unit and integration tests; raised test coverage of the billing service from 48% to 81%' and 'Took part in weekly code reviews for a team of 6 engineers.'",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Model data and write efficient SQL for PostgreSQL.",
+      "type": "Must",
+      "evidence": "SQL: Brightloop, 'cut the monthly revenue report query from 40 seconds to 3 seconds by adding indexes.' Data modelling: only data migration scripts when the customer table was split into accounts and contacts (Junior Developer); designing the split itself is not stated.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Deploy and monitor services on AWS using Docker and CI/CD pipelines.",
+      "type": "Must",
+      "evidence": "Deploy: Brightloop, 'Moved three services from manual deployment to GitHub Actions pipelines building Docker images deployed to AWS ECS.' Monitor: CloudWatch listed under skills, no example.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Join the on-call rotation and help resolve production incidents.",
+      "type": "Must",
+      "evidence": "No evidence in CV.",
+      "rating": "Missing"
+    },
+    {
+      "requirement": "3+ years of professional backend development experience.",
+      "type": "Must",
+      "evidence": "Brightloop, Software Engineer, March 2022 to present (about 4 years 9 months), after a junior internship and contract from September 2021.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Strong Python skills.",
+      "type": "Must",
+      "evidence": "Python across all Brightloop work (Django, Django REST Framework, pytest) and the BSc final project (Python, Flask).",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Experience with relational databases (PostgreSQL).",
+      "type": "Must",
+      "evidence": "Brightloop: 'Wrote and tuned PostgreSQL queries'; AWS RDS and PostgreSQL listed under skills.",
+      "rating": "Strong"
+    },
+    {
+      "requirement": "Clear written communication in English.",
+      "type": "Must",
+      "evidence": "English listed as fluent. No example of written work (design docs, reviews written up) is given.",
+      "rating": "Partial"
+    },
+    {
+      "requirement": "Experience with event streaming (Kafka or similar).",
+      "type": "Preferred",
+      "evidence": "No evidence in CV.",
+      "rating": "Missing"
+    },
+    {
+      "requirement": "Kubernetes experience.",
+      "type": "Preferred",
+      "evidence": "No evidence in CV. Containers ran on AWS ECS, a different orchestrator.",
+      "rating": "Missing"
+    },
+    {
+      "requirement": "Experience in logistics or supply-chain software.",
+      "type": "Preferred",
+      "evidence": "BSc final project: 'a route-planning web app for a student delivery co-op (Python, Flask)'. An academic project, not professional work.",
+      "rating": "Partial"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Right to work in the Netherlands (no visa sponsorship)",
+      "note": "The CV does not state your work status. Confirm you already have the right to work, and have the document ready for the recruiter call."
+    },
+    {
+      "item": "Hybrid: 2 days a week in the Rotterdam office",
+      "note": "Not on the CV. Check your commute and say clearly in the recruiter call that 2 office days work for you."
+    },
+    {
+      "item": "Dates",
+      "note": "Applications close 15 January 2027. Today is 10 December 2026, so the role is open; apply well before the deadline."
+    }
+  ],
+  "questions": [
+    {
+      "category": "Technical",
+      "question": "Live coding: build an endpoint that returns a customer's shipments, filtered by status and paginated. Talk us through it.",
+      "why_asked": "JD: design, build and maintain REST APIs in Python; the process includes a 90-minute live coding exercise.",
+      "answer": "Direct answer: clarify the inputs first (which statuses, page size, sort order), define the response shape, write the query with a filter and LIMIT/OFFSET or a cursor, validate parameters, and add tests for an empty result, a bad status and the last page. Then say what you would add with more time (an index on customer and status, rate limits). CV example: at Brightloop I built and maintained Django REST Framework APIs for an invoicing product used by 1,200 business customers. [If you have used DRF pagination or filtering there, name the class; if not, say you would read the docs.]",
+      "cv_source": "Brightloop, Software Engineer: 'Built and maintained REST APIs in Python (Django REST Framework) for an invoicing product used by 1,200 business customers.'"
+    },
+    {
+      "category": "Technical",
+      "question": "A PostgreSQL query has become slow. How do you find and fix the cause?",
+      "why_asked": "JD: write efficient SQL for PostgreSQL.",
+      "answer": {
+        "S": "At Brightloop the monthly revenue report query took 40 seconds.",
+        "T": "Make the report fast enough to use without changing its results.",
+        "A": "I tuned the query and added indexes. [Say how you found the slow part, for example reading the EXPLAIN plan, and which columns you indexed.]",
+        "R": "The query went from 40 seconds to 3 seconds."
+      },
+      "cv_source": "Brightloop: 'Wrote and tuned PostgreSQL queries; cut the monthly revenue report query from 40 seconds to 3 seconds by adding indexes.'"
+    },
+    {
+      "category": "Technical",
+      "question": "How do you decide what to cover with unit tests and what with integration tests?",
+      "why_asked": "JD: write automated tests.",
+      "answer": {
+        "S": "The Brightloop billing service had 48% test coverage.",
+        "T": "Raise the billing service's test coverage.",
+        "A": "I wrote pytest unit tests and integration tests for the service. [Give your rule of thumb: for example, unit tests for calculation logic, integration tests for API endpoints and database behaviour.]",
+        "R": "Coverage of the billing service rose from 48% to 81%."
+      },
+      "cv_source": "Brightloop: 'Wrote pytest unit and integration tests; raised test coverage of the billing service from 48% to 81%.'"
+    },
+    {
+      "category": "Technical",
+      "question": "Walk us through a CI/CD pipeline you set up. What happens between a merge and production?",
+      "why_asked": "JD: deploy services on AWS using Docker and CI/CD pipelines.",
+      "answer": {
+        "S": "At Brightloop, three services were deployed manually.",
+        "T": "Move them to automated deployment.",
+        "A": "I moved them to GitHub Actions pipelines that build Docker images and deploy them to AWS ECS. [Describe the stages: tests, image build, push to a registry, ECS deploy, and how a failed step stops the release.]",
+        "R": "All three services moved from manual deployment to pipelines. [Add any result you can honestly state, such as fewer failed releases.]"
+      },
+      "flag": "The Action and Result rest partly on bracketed fill-ins. Prepare them from memory before the interview.",
+      "cv_source": "Brightloop: 'Moved three services from manual deployment to GitHub Actions pipelines building Docker images deployed to AWS ECS.'"
+    },
+    {
+      "category": "Technical",
+      "question": "What would you monitor for a booking API, and what would you alert on?",
+      "why_asked": "JD: monitor services on AWS.",
+      "answer": "Direct answer: request rate, error rate and latency (the p95, not only the average) per endpoint, plus database connections and queue or job backlogs; alert on symptoms users feel (error rate or latency above a threshold for several minutes), not on every CPU spike. CV example: CloudWatch is listed among my AWS skills, and I deployed services to ECS at Brightloop. [Only describe CloudWatch dashboards or alarms here if you really set them up.]",
+      "flag": "Monitoring rests on a listed skill with no example on the CV. If you have not set up alarms, say so and describe what you would do.",
+      "cv_source": "Skills: 'AWS (ECS, RDS, CloudWatch)'; Brightloop: services 'deployed to AWS ECS'."
+    },
+    {
+      "category": "Role-specific",
+      "question": "System design: design the tracking service that tells a customer where their pallet is.",
+      "why_asked": "JD: the final stage is a system design interview; Larkspur's product is booking and tracking for haulage firms.",
+      "answer": "Direct answer: start with requirements (how many updates per pallet, how fresh the location must be, who reads it), then sketch the API, the data model (pallet, shipment, tracking events), where events come from (driver app), how they are stored (PostgreSQL with an index on pallet and time, or a time-series store at high volume) and how reads stay fast (cache the latest position). Close with failure cases: late or duplicate events. CV example: my BSc final project was a route-planning web app for a student delivery co-op, and at Brightloop I build Django REST APIs and tune PostgreSQL. [Pick one trade-off you would explain, such as polling vs push.]",
+      "flag": "No professional logistics or large-scale design work is on the CV; the closest are an academic project and invoicing APIs.",
+      "cv_source": "Education: 'Final project: a route-planning web app for a student delivery co-op (Python, Flask)'; Brightloop REST API and PostgreSQL work."
+    },
+    {
+      "category": "Role-specific",
+      "question": "How would you design the data model for bookings, shipments and pallets?",
+      "why_asked": "JD: model data for PostgreSQL.",
+      "answer": {
+        "S": "At Brightloop, the customer table was split into accounts and contacts.",
+        "T": "As a junior developer, I wrote the data migration scripts for that change.",
+        "A": "I wrote scripts that moved existing customer data into the new tables. [Say how you checked nothing was lost.] For Larkspur, I would start from the questions the product must answer, give each real-world thing its own table (booking, shipment, pallet, location event), and add constraints and indexes for the most common queries.",
+        "R": "The migration supported the new accounts-and-contacts model. [Add the outcome you remember.]"
+      },
+      "flag": "The CV shows migrating data after a model change, not designing the model. Do not claim you designed the split.",
+      "cv_source": "Brightloop, Junior Developer: 'Wrote data migration scripts when the customer table was split into accounts and contacts.'"
+    },
+    {
+      "category": "Role-specific",
+      "question": "You are on call and the booking API starts returning errors at 2 a.m. What do you do?",
+      "why_asked": "JD: join the on-call rotation and help resolve production incidents.",
+      "answer": "Honest answer: I haven't been on an on-call rotation yet. The closest I have is running deployments for three services at Brightloop, so I know where logs and recent changes live. My approach: confirm the impact, check whether a recent deploy lines up with the errors and roll back if it does, then look at logs and the database, keep the team updated in one channel, and write up the cause afterwards.",
+      "flag": "No on-call or incident experience on the CV. Say so plainly; then show the approach.",
+      "cv_source": "Brightloop: 'Moved three services from manual deployment to GitHub Actions pipelines ... deployed to AWS ECS.' No incident line on the CV."
+    },
+    {
+      "category": "Role-specific",
+      "question": "Customer integrations call our API. How do you change an API without breaking them?",
+      "why_asked": "JD: the platform team owns customer integrations; maintain REST APIs.",
+      "answer": "Direct answer: add, don't change: new optional fields are safe, removing or renaming fields is not. For breaking changes, version the API, announce a deprecation date, log who still calls the old version, and keep tests that pin the response shape. CV example: the Brightloop invoicing API serves 1,200 business customers. [Give one change you shipped to that API and how you kept it compatible.]",
+      "cv_source": "Brightloop: REST APIs 'for an invoicing product used by 1,200 business customers.'"
+    },
+    {
+      "category": "Role-specific",
+      "question": "Have you worked with Kafka or another event streaming system?",
+      "why_asked": "JD nice-to-have: event streaming (Kafka or similar).",
+      "answer": "Honest answer: not yet. I know the idea: producers write events to a log, consumers read them at their own pace, which suits tracking updates from many drivers. My experience is request-response APIs in Django REST Framework with PostgreSQL. I'd be keen to learn it on your platform.",
+      "flag": "No evidence in the CV. Do not bluff details.",
+      "cv_source": "No CV line covers event streaming; closest is Brightloop REST API work."
+    },
+    {
+      "category": "Behavioural",
+      "question": "Tell us about a code review where you disagreed with a colleague.",
+      "why_asked": "JD: take part in code review; team of 9.",
+      "answer": {
+        "S": "At Brightloop I take part in weekly code reviews for a team of 6 engineers.",
+        "T": "[Describe one review where you and a colleague disagreed.]",
+        "A": "[What you said, how you backed it up, and how you agreed.]",
+        "R": "[The outcome and what you learned.]"
+      },
+      "flag": "The story itself is a fill-in. Use a real review; do not invent one.",
+      "cv_source": "Brightloop: 'Took part in weekly code reviews for a team of 6 engineers.'"
+    },
+    {
+      "category": "Behavioural",
+      "question": "Tell us about a piece of work you are proud of.",
+      "why_asked": "Assesses impact and ownership; JD values efficient SQL and tested code.",
+      "answer": {
+        "S": "Brightloop's billing service had 48% test coverage.",
+        "T": "Raise the service's test coverage.",
+        "A": "I wrote pytest unit and integration tests for the service.",
+        "R": "Coverage rose from 48% to 81%. [Add what changed for the team, if you know.]"
+      },
+      "cv_source": "Brightloop: 'raised test coverage of the billing service from 48% to 81%.'"
+    },
+    {
+      "category": "Behavioural",
+      "question": "Describe a time you moved from junior to taking on more responsibility.",
+      "why_asked": "JD asks for 3+ years; they will probe growth.",
+      "answer": {
+        "S": "I started at Brightloop as a junior developer (internship, then contract) in September 2021.",
+        "T": "My work was fixing bugs in Django admin pages and writing data migration scripts.",
+        "A": "In March 2022 I became a Software Engineer and took on API work, testing and deployment pipelines.",
+        "R": "I now build and maintain REST APIs, moved three services to CI/CD and raised billing test coverage from 48% to 81%."
+      },
+      "cv_source": "Brightloop, Junior Developer (September 2021 to February 2022) and Software Engineer (March 2022 to present)."
+    },
+    {
+      "category": "Behavioural",
+      "question": "How do you explain a technical decision in writing to non-engineers?",
+      "why_asked": "JD: clear written communication in English.",
+      "answer": "Direct answer: lead with the decision and its effect on them, one sentence of why, the trade-off in plain words, and what they need to do. Keep jargon out or explain it once. CV example: [name one written update, ticket or document you wrote at Brightloop, for example about the report query going from 40 seconds to 3 seconds].",
+      "flag": "No written-communication example on the CV. Bring a real one.",
+      "cv_source": "Languages: 'English (fluent)'; Brightloop report query result."
+    },
+    {
+      "category": "Behavioural",
+      "question": "Why Larkspur Freight, and why logistics?",
+      "why_asked": "Motivation; JD nice-to-have: logistics or supply-chain software.",
+      "answer": "Structure: what draws you to the product (APIs that move real pallets for 400 haulage firms), the link to your past (your BSc final project was a route-planning app for a student delivery co-op), and what you would bring (Django REST APIs, testing, PostgreSQL tuning). [Put your own honest reason in here.]",
+      "flag": "Motivation is your opinion; the CV can only anchor it.",
+      "cv_source": "Education: 'route-planning web app for a student delivery co-op (Python, Flask)'."
+    }
+  ],
+  "revision_notes": [
+    {
+      "topic": "REST API design in Python (Django REST Framework and FastAPI)",
+      "summary": "Larkspur names FastAPI or Django. You know DRF; FastAPI uses type hints and Pydantic models for validation and is async-first. Expect to discuss resource naming, status codes, pagination, idempotency and versioning.",
+      "bullets": [
+        "Which HTTP status for validation errors (400 vs 422) and for conflicts (409)?",
+        "How do you make a POST safe to retry (idempotency keys)?",
+        "Cursor vs offset pagination: when does offset break?",
+        "How would you version an API used by external customers?",
+        "FastAPI basics: path operations, Pydantic models, dependency injection."
+      ],
+      "cv_link": "Brightloop: DRF APIs for 1,200 business customers."
+    },
+    {
+      "topic": "PostgreSQL performance and data modelling",
+      "summary": "Know how to read EXPLAIN (ANALYZE), when an index helps (selective filters, joins, ORDER BY) and when it does not, and the basics of normalisation and constraints.",
+      "bullets": [
+        "Read an EXPLAIN plan: sequential scan vs index scan.",
+        "Composite index column order.",
+        "N+1 queries in an ORM and how to fix them (select_related / prefetch_related).",
+        "Foreign keys, unique constraints and when to denormalise.",
+        "Safe migrations on a busy table."
+      ],
+      "cv_link": "Brightloop: report query from 40 s to 3 s with indexes; data migration scripts."
+    },
+    {
+      "topic": "Live coding in Python",
+      "summary": "A 90-minute exercise rewards talking aloud, clarifying requirements, a working simple version first, then tests and refinement.",
+      "bullets": [
+        "Restate the problem and confirm edge cases before coding.",
+        "Write a small working version, then improve.",
+        "Add tests as you go (pytest style).",
+        "Use standard library well: dicts, collections, dataclasses.",
+        "Say the time and space complexity of your solution."
+      ],
+      "cv_link": "Python across all Brightloop work; pytest testing."
+    },
+    {
+      "topic": "System design basics",
+      "summary": "The design interview checks you can turn a vague product need into components and trade-offs: API, data store, caching, queues, scaling and failure handling.",
+      "bullets": [
+        "Start with requirements and numbers (requests per second, data size).",
+        "Draw the request path end to end.",
+        "Where to cache and how it goes stale.",
+        "When to use a queue or event stream instead of a direct call.",
+        "What fails first and how you would notice."
+      ],
+      "cv_link": "New at this scale for you: see gap plan. Closest: Brightloop APIs and the route-planning project."
+    },
+    {
+      "topic": "On-call and incident response",
+      "summary": "On-call means being the first responder when production breaks. Interviewers look for calm triage, communication and blameless follow-up.",
+      "bullets": [
+        "First steps: impact, recent changes, roll back.",
+        "Where you look: dashboards, logs, the database.",
+        "How you communicate during an incident.",
+        "What goes into a post-incident review.",
+        "Runbooks and alerts that page a human only when needed."
+      ],
+      "cv_link": "New to you: see gap plan."
+    },
+    {
+      "topic": "Kafka and Kubernetes (nice to have)",
+      "summary": "Kafka is a durable event log: producers append, consumer groups read independently. Kubernetes schedules containers across machines, like ECS, with pods, deployments and services.",
+      "bullets": [
+        "Topic, partition, offset, consumer group.",
+        "At-least-once delivery and idempotent consumers.",
+        "Pod vs deployment vs service.",
+        "How ECS and Kubernetes compare.",
+        "Why a tracking platform might use events."
+      ],
+      "cv_link": "New to you: see gap plan. Closest: Docker images deployed to AWS ECS."
+    }
+  ],
+  "gap_plan": [
+    {
+      "requirement": "Model data and write efficient SQL for PostgreSQL.",
+      "item": "Data modelling",
+      "rating": "Partial",
+      "say": "\"I've tuned PostgreSQL queries, for example a report from 40 seconds to 3, and I wrote the migration scripts when our customer table was split. I haven't led a schema design from scratch yet.\"",
+      "tonight": "Sketch a schema for bookings, shipments, pallets and tracking events on paper, with keys and two indexes, and explain it aloud in 3 minutes."
+    },
+    {
+      "requirement": "Deploy and monitor services on AWS using Docker and CI/CD pipelines.",
+      "item": "Monitoring on AWS",
+      "rating": "Partial",
+      "say": "\"I moved three services to GitHub Actions and Docker on ECS. On monitoring, I know CloudWatch at a basic level and would want to learn your alerting setup.\"",
+      "tonight": "Read the AWS CloudWatch alarms getting-started page and write the 4 alerts you would set for a booking API."
+    },
+    {
+      "requirement": "Join the on-call rotation and help resolve production incidents.",
+      "item": "On-call",
+      "rating": "Missing",
+      "say": "\"I haven't been on call yet. Here's how I'd handle my first incident...\" then the triage steps from Q8.",
+      "tonight": "Read one public post-incident review (for example on the Google SRE book site, chapter 'Postmortem Culture') and practise Q8 aloud twice."
+    },
+    {
+      "requirement": "Clear written communication in English.",
+      "item": "Written English",
+      "rating": "Partial",
+      "say": "Offer a concrete example of something you wrote at work (a ticket, a review comment, a short design note).",
+      "tonight": "Write a 150-word note explaining the 40 s to 3 s query fix to a non-engineer. Keep it to bring up in Q14."
+    },
+    {
+      "requirement": "Experience with event streaming (Kafka or similar).",
+      "item": "Kafka",
+      "rating": "Missing",
+      "say": "\"Not yet; my work has been request-response APIs. I understand the model and would like to learn it here.\"",
+      "tonight": "Read the Apache Kafka 'Introduction' page and explain topics, partitions and consumer groups aloud in 2 minutes."
+    },
+    {
+      "requirement": "Kubernetes experience.",
+      "item": "Kubernetes",
+      "rating": "Missing",
+      "say": "\"I've run containers on AWS ECS, not Kubernetes. The ideas carry over: images, services, rolling deploys.\"",
+      "tonight": "Covered by the task for Kafka: add 15 minutes on the Kubernetes docs 'Concepts: Overview' page."
+    },
+    {
+      "requirement": "Experience in logistics or supply-chain software.",
+      "item": "Logistics domain",
+      "rating": "Partial",
+      "say": "\"My BSc final project was a route-planning app for a student delivery co-op. I haven't worked in logistics professionally.\"",
+      "tonight": "Covered by the task for Data modelling: the schema exercise uses Larkspur's own domain."
+    }
+  ],
+  "company_angle": {
+    "research": [
+      {
+        "clue": "'400 European haulage firms' move pallets on the platform",
+        "research": "Look up how pallet networks and haulage bookings work, so you can talk about their users in the design interview."
+      },
+      {
+        "clue": "APIs behind the web app, driver app and customer integrations",
+        "research": "Check whether Larkspur publishes API docs; note how they version and paginate."
+      },
+      {
+        "clue": "Platform team of 9 engineers",
+        "research": "Look for engineering blog posts or talks to learn their stack (FastAPI or Django?) before the coding round."
+      },
+      {
+        "clue": "On-call rotation",
+        "research": "Prepare to ask how often each engineer is on call and how incidents are reviewed."
+      },
+      {
+        "clue": "Rotterdam office, hybrid 2 days",
+        "research": "Plan the commute so you can answer confidently in the recruiter call."
+      }
+    ],
+    "questions_to_ask": [
+      {
+        "question": "Is the platform mainly FastAPI or Django today, and is there a plan to move between them?",
+        "why": "JD says 'FastAPI or Django'."
+      },
+      {
+        "question": "How does the on-call rotation work for a new engineer, and what support do you get the first time?",
+        "why": "JD: join the on-call rotation."
+      },
+      {
+        "question": "What does the system design round usually focus on for this team?",
+        "why": "The process ends with a system design interview."
+      },
+      {
+        "question": "How do tracking updates from the driver app reach the platform today?",
+        "why": "Clue: driver app and tracking; nice-to-have event streaming."
+      },
+      {
+        "question": "What would a good first three months look like for this hire?",
+        "why": "Mid-level role in a team of 9; shows how success is measured."
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "time": "Hour 0 to Hour 0.5",
+      "block": "Orient",
+      "tasks": "Read the Snapshot and match table. Confirm right to work and the 2 office days (eligibility checks)."
+    },
+    {
+      "time": "Hour 0.5 to Hour 2.5",
+      "block": "Live coding warm-up",
+      "tasks": "Two timed Python problems (45 minutes each) talking aloud, with pytest tests. Then revision note 'Live coding in Python'."
+    },
+    {
+      "time": "Hour 2.5 to Hour 3",
+      "block": "Break and meal",
+      "tasks": "Eat away from the screen."
+    },
+    {
+      "time": "Hour 3 to Hour 4.5",
+      "block": "Biggest gaps",
+      "tasks": "Gap plan: on-call (Q8 aloud twice, read the postmortem chapter), then monitoring (CloudWatch alarms task)."
+    },
+    {
+      "time": "Hour 4.5 to Hour 6",
+      "block": "System design",
+      "tasks": "Revision note 'System design basics'. Design the tracking service (Q6) on paper in 35 minutes; then the data model task."
+    },
+    {
+      "time": "Hour 6 to Hour 6.5",
+      "block": "Break",
+      "tasks": "Walk."
+    },
+    {
+      "time": "Hour 6.5 to Hour 7.5",
+      "block": "Nice-to-haves",
+      "tasks": "Kafka and Kubernetes tasks from the gap plan; revision note 6."
+    },
+    {
+      "time": "Hour 7.5 to Hour 8.5",
+      "block": "Meal",
+      "tasks": "Dinner."
+    },
+    {
+      "time": "Hour 8.5 to Hour 10.5",
+      "block": "Answers out loud and company research",
+      "tasks": "Fill every bracket in Q1 to Q15, then say each answer aloud once. Research Larkspur using section 6; write your 5 questions on a card."
+    },
+    {
+      "time": "Hour 10.5 to Hour 11",
+      "block": "Wind down",
+      "tasks": "Lay out what you need for tomorrow. No screens."
+    },
+    {
+      "time": "Hour 11 to Hour 18.5",
+      "block": "Sleep",
+      "tasks": "7.5 hours of sleep, waking 5.5 hours before the interview."
+    },
+    {
+      "time": "Hour 18.5 to Hour 19.5",
+      "block": "Breakfast and light review",
+      "tasks": "Re-read selling points and gaps."
+    },
+    {
+      "time": "Hour 19.5 to Hour 21.5",
+      "block": "Timed mock of the real format",
+      "tasks": "A 90-minute live coding problem (for example: a shipment status endpoint with filtering, pagination and tests), talking aloud and recording yourself; then 30 minutes reviewing it."
+    },
+    {
+      "time": "Hour 21.5 to Hour 23",
+      "block": "Rest and logistics",
+      "tasks": "Eat, check your laptop, editor and internet if remote, or the route if on site."
+    },
+    {
+      "time": "Hour 23 to Hour 23.5",
+      "block": "Final review",
+      "tasks": "Work through the 30-minute checklist."
+    },
+    {
+      "time": "Hour 23.5 to Hour 24",
+      "block": "Settle",
+      "tasks": "Breathe, water, join or arrive 5 minutes early."
+    }
+  ],
+  "final_checklist": [
+    "I can say my three selling points with their numbers (1,200 customers, 48% to 81%, 40 s to 3 s).",
+    "I can explain the on-call answer honestly without bluffing.",
+    "Every bracket in Q1 to Q15 is filled with a true detail.",
+    "I can sketch the tracking-service design in 5 minutes.",
+    "I know the status codes and pagination options I would use.",
+    "I can explain EXPLAIN plans and when an index helps.",
+    "I have my right-to-work document ready.",
+    "I have my 5 questions to ask written down.",
+    "Editor, Python version and internet tested for the coding round.",
+    "Water and a pen within reach."
+  ]
+}
