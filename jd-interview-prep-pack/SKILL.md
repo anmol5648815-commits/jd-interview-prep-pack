@@ -15,6 +15,7 @@ The candidate has one job description (JD), one CV and about 24 hours. Produce a
 - **No CV?** Ask for it (PDF, DOCX, text or pasted) and stop. Do not write anything from the JD alone.
 - **No JD?** Ask for it and stop.
 - Read both in full. Extract text from PDF/DOCX with any available tool (for example `pypdf`, `python-docx`, or `pdftotext`). If you cannot open a file (no tools, a scanned image with no text), ask the user to paste the text and stop.
+- If the JD or CV is cut short (contains "..." or ends mid-line), work only from the visible text, do not guess what is missing, and say so in one line in the Snapshot.
 - **Not a CV?** If the "CV" is a cover letter, a LinkedIn summary or a few lines, use it, but treat only what it states as evidence and say in the Snapshot that the evidence base is thin.
 - Do not ask anything else. Company, role and interview date come from the JD; if one is missing, write "not stated in the JD" and carry on. If the JD has no job title, name the role in 4 words or fewer from the JD's own wording and add "(no title in the JD)". If you do not know today's date, say so in the Eligibility "Dates" row instead of guessing.
 
@@ -43,6 +44,7 @@ The candidate has one job description (JD), one CV and about 24 hours. Produce a
    - Rows come only from lines in a list (bullets, or one requirement per line). Prose paragraphs about the role do not become rows; use them for the questions, revision notes and company angle.
    - Two exceptions: a line that is word-for-word the same as an earlier line (ignoring "the", "a", punctuation and capitals) is dropped; and if a whole list is restated under another heading (the same items in the same order, only reworded, for example "Qualifications" and then "Key Requirements"), use the first list only. In both cases the kept row gets "(also listed under …)".
    - A line offering alternatives ("one or more of: A, B, C", "relevant profiles include A, B, C", "experience in X or Y") is one row, rated on the candidate's best match. If the alternatives are listed as sub-bullets under a lead-in line, the lead-in and its sub-bullets are still one row.
+   - A line that mixes an eligibility item with a skill (for example "working as a freelancer with excellent Hindi and English") stays one scored row, rated on the skill part only; the eligibility part also goes in the Eligibility checks (step 2).
    - Tag each row **Must** (responsibilities and required/basic/minimum lines) or **Preferred** (only lines the JD marks optional: under a preferred/nice-to-have/bonus heading, or a listed line containing "a plus", "ideally", "relevant profiles include", "beneficial but not required").
 2. **Pull out eligibility items** that the JD states and a CV normally does not show (residency, equipment, internet, availability, right to work, contract type, age). These go in a separate "Eligibility checks" list, are not rated and do not affect the score. Only list what the JD actually says or directly implies; if it has none, write one row saying so. Always add a "Dates" row: the JD's dates checked against today, or "No dates stated in the JD; confirm the role is still open".
 3. **Rate each remaining requirement** against the CV:
@@ -68,7 +70,7 @@ Keep each item to one or two lines. The score reason sits in the page-1 score bo
 - Top 3 gaps: the most important Missing or Partial items. If there are fewer than 3, list them and fill the rest with the biggest risks in the selection process (for example "no GitHub link yet"), labelled as risks.
 
 ### 2. JD-to-CV match table
-Columns: Requirement | Must/Preferred | CV evidence | Rating. Every requirement from step 3 appears. Evidence quotes or closely paraphrases the CV and names the role or project it comes from. For Missing, write "No evidence in CV". Then an "Eligibility checks (not scored)" table: Item | What to confirm.
+Columns: Requirement | Must/Preferred | CV evidence | Rating. Every requirement from step 3 appears, except the eligibility items moved out in step 3.2. Evidence quotes or closely paraphrases the CV and names the role or project it comes from. For Missing, write "No evidence in CV". Then an "Eligibility checks (not scored)" table: Item | What to confirm.
 
 ### 3. Likely interview questions with answer drafts
 About 15 questions, split into three groups: **Technical** (the tools, methods and tests the JD names), **Role-specific** (the day-to-day tasks and scenarios in the JD) and **Behavioural**. For each:
@@ -87,10 +89,10 @@ One row per Missing and Partial item: Gap | Rating | What to say in the intervie
 
 ### 6. Company and role angle
 - What to research about the company, using the JD's own clues (products, clients, team size, markets, values, programme names). List the clue and what to look up.
-- 5 sharp questions to ask the interviewer, each tied to something in the JD (quality bar, metrics, training, team, growth). No questions the JD already answers. If the first stage has no human to ask (AI interviewer, online test), keep the 5 questions, head them "for your first human contact (recruiter or onboarding)" and say why.
+- 5 sharp questions to ask the interviewer, each tied to something in the JD (quality bar, metrics, training, team, growth). No questions the JD already answers. If the first stage has no human to ask (AI interviewer, online test, or a qualification test or rating assessment with no interview), keep the 5 questions, head them "for your first human contact (recruiter or onboarding)" and say why.
 
 ### 7. 24-hour schedule
-An hour-by-hour plan from "now" (Hour 0) to the interview (Hour 24), including meals and 7 to 8 hours of sleep placed so the candidate wakes 5 to 6 hours before the interview. Order: orient and fix eligibility items first; then the highest-value gaps and revision notes; answers out loud and company research in the block before sleep; after sleep, a timed mock of the real selection format, then the final review. If the JD gives no interview time, assume Hour 24 and say so. Label times as "Hour 3 to Hour 5", never as clock times. For an AI or one-way video interview, the mock is: 8 likely questions from section 3 in random order, answered aloud at about 2 minutes each, recorded (on camera for video, audio only for a voice interview), then played back against the checklist. End with a **30-minute final review checklist** (8 to 12 tick boxes).
+An hour-by-hour plan from "now" (Hour 0) to the interview (Hour 24), including meals and 7 to 8 hours of sleep placed so the candidate wakes 5 to 6 hours before the interview. Order: orient and fix eligibility items first; then the highest-value gaps and revision notes; answers out loud and company research in the block before sleep; after sleep, a timed mock of the real selection format, then the final review. If the JD gives no interview time, assume Hour 24 and say so. Label times as "Hour 3 to Hour 5", never as clock times. For an AI or one-way video interview, the mock is: 8 likely questions from section 3 in random order, answered aloud at about 2 minutes each, recorded (on camera for video, audio only for a voice interview), then played back against the checklist. For a qualification test or rating assessment, the mock is a timed set of practice tasks in that format (for example 20 rating tasks with written rationales), then checking each one against the published guidelines or the JD's stated criteria. End with a **30-minute final review checklist** (8 to 12 tick boxes).
 
 ## 5. Build the documents
 

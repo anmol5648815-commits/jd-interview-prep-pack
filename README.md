@@ -90,6 +90,8 @@ Brightloop B.V. | Software Engineer | March 2022 to present
 ...
 ```
 
+> The input above is a short excerpt. The pack was built from the full CV in [test run 01](examples/01-tech-backend-engineer/input-cv.md), which is why it scores 56. Running the skill on this excerpt alone gives a lower score, because the excerpt CV holds less evidence.
+
 **Output** ([full PDF](examples/01-tech-backend-engineer/larkspur-freight-backend-engineer-prep-pack.pdf), 13 pages). Contact details and home city are gone; the score is 56 / 100, with every row shown:
 
 | Requirement | Must / Pref. | CV evidence | Rating |
