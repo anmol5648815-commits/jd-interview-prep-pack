@@ -5,7 +5,7 @@
 **Give it a job description and your CV. Get a print-ready prep pack for that exact job, built only from what your CV actually says.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.9-1F3A5F.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.9.1-1F3A5F.svg)](CHANGELOG.md)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg)](https://agentskills.io/specification)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-tested-success.svg)](#claude-code)
 [![Any LLM](https://img.shields.io/badge/ChatGPT%20%C2%B7%20Qwen%20%C2%B7%20any%20LLM-paste%20the%20file-lightgrey.svg)](#any-other-llm-chatgpt-qwen-gemini-)
@@ -50,7 +50,7 @@ You need two things: the job description (pasted text, PDF or DOCX) and your CV.
 2. In Claude.ai, open **Plugins** in the sidebar (older layout: **Customize › Skills**) and upload the ZIP. Skills need **code execution / file creation** turned on in Settings › Capabilities.
 3. Start a chat, attach your CV and the JD, and say *"Prepare me for this job."*
 
-See Anthropic's guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
+See Anthropic's guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### Claude Code
 
@@ -167,7 +167,7 @@ Bug reports, rule fixes and real-world results are very welcome. See [CONTRIBUTI
 
 ## Changelog
 
-Every rule in `SKILL.md` came from a failed test run. See [CHANGELOG.md](CHANGELOG.md) for what broke and what changed in each version, v1.1 to v1.9.
+Every rule in `SKILL.md` came from a failed test run. See [CHANGELOG.md](CHANGELOG.md) for what broke and what changed in each version, v1.1 to v1.9.1.
 
 ## License
 

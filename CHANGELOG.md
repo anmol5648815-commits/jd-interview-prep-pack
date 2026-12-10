@@ -94,14 +94,6 @@ The final JD 2 run applied the restated-list rule correctly: 3 rows, 50/100, no 
 | The final JD 2 pack said the candidate "compared tools across 210+ hours of live teaching"; the CV only says he *teaches* those tools. The reference example had similar upgrades ("understand how AI systems fail from the inside", "I write for a living", "you already do this job"). | New hard rule 2, **Restate, never upgrade**: selling points, match evidence and answers use the CV's own verbs and scope (teaching is not comparing, "contributed" is not "led", a list of tools is not a ranking). Each claim is checked against its CV line and cut back or marked as inference. New quality check: re-read every selling point and answer against its CV source. |
 | | The JD 2 test pack and the TELUS example were corrected and rebuilt (scores unchanged: 50 and 78). |
 
-## v1.9.1: portability test fix
-
-The published SKILL.md was given to two fresh, no-history agents (one on a smaller model) with the README example input. Both followed it without stalling, inventing CV facts or leaking contact details. One rule was still read two ways:
-
-| Problem | Fix |
-|---|---|
-| "Covering every part of the line" was read differently for a line that lists criteria ("quality, relevance, accuracy and usefulness"): one run rated it Strong, the other Partial, a 7-point score gap. | "Every part" now means every action and object the line names, not every quality word in a list of criteria. |
-
 ## v1.9: production-ready release (audit and three new test runs)
 
 Three new runs on fictional JD + CV pairs (tech, non-tech retail, fresher intern) are in `examples/`, with pass/fail per check in `examples/README.md`.
@@ -121,3 +113,11 @@ Three new runs on fictional JD + CV pairs (tech, non-tech retail, fresher intern
 | The reference example printed the author's real name. | Replaced with "Sample Candidate" and rebuilt (score unchanged: 78). PDF creation dates stripped from all example PDFs. |
 
 Repo: MIT LICENSE, CONTRIBUTING.md, issue templates (bug, feature, share your result), PR template, `.gitignore`, `.gitattributes`, `tests/verify_examples.py`, a new README with quick start for Claude.ai, Claude Code and any other LLM, a social preview image and a launch kit in `docs/`. CHANGELOG moved to the repo root.
+
+## v1.9.1: portability test fix
+
+The published SKILL.md was given to two fresh, no-history agents (one on a smaller model) with the README example input. Both followed it without stalling, inventing CV facts or leaking contact details. One rule was still read two ways:
+
+| Problem | Fix |
+|---|---|
+| "Covering every part of the line" was read differently for a line that lists criteria ("quality, relevance, accuracy and usefulness"): one run rated it Strong, the other Partial, a 7-point score gap. | "Every part" now means every action and object the line names, not every quality word in a list of criteria. |

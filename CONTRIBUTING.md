@@ -27,6 +27,16 @@ python tests/verify_examples.py
 
 `verify_examples.py` checks the seven sections, the score formula, counts, CV sources, gap plan coverage, contact-detail leaks and that every number in a claim appears in the CV or JD. It can't judge whether a verb was upgraded: re-read each answer against its CV line yourself.
 
+## Building the release ZIP
+
+From an up-to-date `main`, with the skill folder at the root of the archive:
+
+```bash
+git archive --format=zip -o dist/jd-interview-prep-pack.zip main jd-interview-prep-pack/
+```
+
+Attach `dist/jd-interview-prep-pack.zip` to the GitHub release (`dist/` is git-ignored).
+
 ## Style for SKILL.md
 
 - Numbered steps, short sentences, one rule per bullet, and an example or a default for every rule.
